@@ -1,27 +1,145 @@
 <!doctype html>
 <html lang="en-IN">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>saharshkumar7 projects</title>
-    <meta name="description" content="Web projects by saharshkumar7." />
-    <link rel="icon" href="data:," />
-    <link rel="stylesheet" href="/style.css" />
-  </head>
-  <body>
-    <main>
-      <h1>Projects</h1>
-      <p>Web apps you can open and use straight away.</p>
-      <ul>
-        <li><a href="/MoneyWise/"><strong>MoneyWise</strong><p>Pocket money and savings tracker for students.</p></a></li>
-        <li><a href="/Rakshak-v2/"><strong>Rakshak v2</strong><p>A shield against scam calls, phishing links, fake UPI codes and expired medicine, in Hindi and English.</p></a></li>
-        <li><a href="/khadya-disha/"><strong>Khadya Disha</strong><p>Voice-first guide to an FSSAI food registration or licence, in Hindi, Hinglish and English.</p></a></li>
-        <li><a href="/halfsecond/"><strong>HalfSecond</strong><p>Film a school gate and find near-misses between people and vehicles.</p></a></li>
-        <li><a href="/LabelLens/"><strong>LabelLens</strong><p>Reads the tiny print on medicine strips and food labels aloud.</p></a></li>
-        <li><a href="/RxMunshi/"><strong>RxMunshi</strong><p>An approval-based assistant for Indian pharmacies.</p></a></li>
-        <li><a href="/Apple-at-50/"><strong>Apple at 50</strong><p>An Apple-inspired web experience in plain HTML, CSS and JavaScript.</p></a></li>
-        <li><a href="/Rakshak/"><strong>Rakshak</strong><p>The first version of Rakshak.</p></a></li>
-      </ul>
-    </main>
-  </body>
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Saharsh Kumar (Saharsh Kr) — Student developer building AI that protects people</title>
+<meta name="description" content="Saharsh Kumar: student developer from India building on-device AI for scams, safety, health and small businesses." />
+<link rel="canonical" href="https://saharshkumar7.github.io/" />
+<meta name="author" content="Saharsh Kumar" />
+<meta name="keywords" content="Saharsh Kumar, Saharsh Kr, saharshkumar7, Saharsh Kumar portfolio, student developer India, AI developer" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://saharshkumar7.github.io/" />
+<meta name="twitter:card" content="summary_large_image" />
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Saharsh Kumar","alternateName":["Saharsh Kr","saharshkumar7"],"url":"https://saharshkumar7.github.io/","image":"https://avatars.githubusercontent.com/u/283966321?v=4","jobTitle":"Student Developer","nationality":"India","knowsAbout":["Artificial Intelligence","Computer Vision","Web Development","Robotics"],"sameAs":["https://github.com/saharshkumar7","https://www.linkedin.com/in/saharshkumar7"]}</script>
+<meta name="theme-color" content="#060609" />
+<meta property="og:title" content="Saharsh Kumar — Portfolio" />
+<meta property="og:image" content="https://saharshkumar7.github.io/assets/shots/originlock.webp" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g'%3E%3Cstop stop-color='%238b5cf6'/%3E%3Cstop offset='1' stop-color='%2322d3ee'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='16' cy='16' r='16' fill='url(%23g)'/%3E%3Ctext x='16' y='21' font-size='13' font-weight='800' text-anchor='middle' font-family='sans-serif' fill='%23060609'%3ESK%3C/text%3E%3C/svg%3E" />
+<link rel="preload" href="/figtree.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+<div class="aurora" aria-hidden="true"><span></span><span></span><span></span></div>
+<canvas id="field" aria-hidden="true"></canvas>
+<div class="vignette" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+<div class="cursor" aria-hidden="true"></div><div class="cursor-ring" aria-hidden="true"></div>
+<div class="progress" aria-hidden="true"></div>
+
+<nav class="nav" aria-label="Main">
+  <a class="nav__logo" href="#top" aria-label="Home">SK</a>
+  <div class="nav__links">
+    <a href="#work" class="keep">Work</a><a href="#about">About</a><a href="#stack">Stack</a><a href="#log">Log</a>
+  </div>
+  <a class="nav__cta magnetic" href="#contact">Let's talk</a>
+</nav>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap hero__grid">
+    <div>
+      <span class="status"><i></i>Student developer · India · Open to hackathons</span>
+      <h1>
+        <span class="line"><span style="--i:0">I build AI</span></span>
+        <span class="line"><span style="--i:1">that <span class="rotator" id="rotator">protects</span></span></span>
+        <span class="line"><span style="--i:2" class="outline">people.</span></span>
+      </h1>
+      <p class="hero__sub">I'm <b>Saharsh Kumar</b>. I ship real apps that catch scam calls, read medicine labels aloud, spot near-misses at school gates and firewall AI agents — <b>running on your device, in Hindi and English.</b></p>
+      <div class="hero__ctas">
+        <a class="btn btn--primary magnetic" href="#work">See my work <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+        <a class="btn magnetic" href="https://github.com/saharshkumar7" target="_blank" rel="noopener">GitHub <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+      </div>
+    </div>
+    <div class="stage" id="stage" aria-hidden="true">
+      <div class="stage__inner">
+        <div class="shot"><img src="/assets/shots/rakshak-v2.webp" alt="" /></div>
+        <div class="shot"><img src="/assets/shots/halfsecond.webp" alt="" /></div>
+        <div class="shot"><img src="/assets/shots/originlock.webp" alt="" /></div>
+        <div class="chip chip--a"><span class="dot" style="background:#ef4444">⛔</span><div>Call blocked<small>OriginLock · exfil attempt</small></div></div>
+        <div class="chip chip--b"><span class="dot" style="background:#facc15">🛡️</span><div>DANGER — scam<small>Rakshak · बोलकर बताया</small></div></div>
+        <div class="chip chip--c"><span class="dot" style="background:#22c55e">0.5s</span><div>Near-miss found<small>HalfSecond · on-device</small></div></div>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-hint">SCROLL</div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="marquee__track" id="marquee"></div></div>
+
+<section id="about">
+  <div class="wrap">
+    <div class="stats" data-reveal>
+      <div class="stat"><b data-count="9">0</b><span>Projects shipped</span></div>
+      <div class="stat"><b data-count="8">0</b><span>Live apps you can open now</span></div>
+      <div class="stat"><b data-count="100" data-suffix="%">0</b><span>On-device · your data stays yours</span></div>
+      <div class="stat"><b data-count="2">0</b><span>Languages spoken · हिंदी + English</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="work" style="padding-top:0">
+  <div class="wrap">
+    <div class="section-head">
+      <div data-reveal><span class="eyebrow">Selected work · 2026</span><h2 class="h2">Things I've <em>shipped.</em></h2></div>
+      <p class="lead" data-reveal style="--d:1">Every project below is live. Click any card for the full case study — the problem, how it works and what it's built with.</p>
+    </div>
+
+    <article class="feature" id="featured" data-reveal></article>
+
+    <div class="section-head" style="margin:80px 0 28px">
+      <div class="filters" id="filters" role="tablist" aria-label="Filter projects"></div>
+    </div>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div data-reveal><span class="eyebrow">How I build</span><h2 class="h2">Built for <em>real people.</em></h2></div></div>
+    <div class="bento">
+      <div class="tile tile--wide" data-reveal><div class="tile__glow" style="background:#8b5cf6"></div><div class="tile__icon">📱</div><span class="big">0</span><h4>Runs on your device</h4><p>No servers, no sign-ups, no API keys. Videos, photos and messages never leave the phone — and most apps work offline.</p></div>
+      <div class="tile tile--wide" data-reveal style="--d:1"><div class="tile__glow" style="background:#f59e0b"></div><div class="tile__icon">🗣️</div><span class="big">हि</span><h4>Speaks Hindi &amp; English</h4><p>Verdicts read aloud, big text, senior mode. Built for grandparents, shopkeepers and students — not just developers.</p></div>
+      <div class="tile" data-reveal><div class="tile__glow" style="background:#22d3ee"></div><div class="tile__icon">✅</div><h4>Human approves</h4><p>The model proposes, code validates, a person decides.</p></div>
+      <div class="tile" data-reveal style="--d:1"><div class="tile__glow" style="background:#4ade80"></div><div class="tile__icon">🚀</div><h4>Ships live</h4><p>CI-tested and deployed to GitHub Pages on every push.</p></div>
+      <div class="tile" data-reveal style="--d:2"><div class="tile__glow" style="background:#f472b6"></div><div class="tile__icon">🌍</div><h4>SDG-driven</h4><p>Safety, health, inclusion and education — SDG 3, 4, 10, 16.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="stack">
+  <div class="wrap">
+    <div class="section-head"><div data-reveal><span class="eyebrow">Toolbox</span><h2 class="h2">The <em>stack.</em></h2></div></div>
+    <div class="skills" id="skills"></div>
+  </div>
+</section>
+
+<section id="log">
+  <div class="wrap">
+    <div class="section-head"><div data-reveal><span class="eyebrow">Build log</span><h2 class="h2">Shipping <em>every week.</em></h2></div></div>
+    <ol class="timeline" id="timeline"><div class="timeline__fill" id="tlfill"></div></ol>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <span class="eyebrow" data-reveal>Got an idea, a hackathon or a problem?</span>
+    <h2 class="contact__big" data-reveal>Let's build<br /><span class="grad">something.</span></h2>
+    <a class="contact__mail" href="mailto:saharshkumar92@gmail.com" data-reveal>saharshkumar92@gmail.com</a>
+    <div class="contact__links" data-reveal>
+      <a class="btn btn--primary magnetic" href="mailto:saharshkumar92@gmail.com">Email me <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+      <a class="btn magnetic" href="https://www.linkedin.com/in/saharshkumar7" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn magnetic" href="https://github.com/saharshkumar7" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 Saharsh Kumar · Made in India</span><span>Hand-built · no frameworks · <a href="https://github.com/saharshkumar7/saharshkumar7.github.io">source</a></span></div></footer>
+
+<dialog class="case" id="case" aria-labelledby="case-title"></dialog>
+
+<noscript><style>[data-reveal]{opacity:1;transform:none}</style></noscript>
+<script src="/main.js" defer></script>
+</body>
 </html>
