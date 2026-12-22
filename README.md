@@ -6,6 +6,7 @@ Home page for my projects: https://saharshkumar7.github.io/
 
 | Project | What it does | Code |
 |---|---|---|
+| [Freelunch](https://saharshkumar7.github.io/freelunch/) | Finds and closes free-money loops in shop rules | [GitHub](https://github.com/saharshkumar7/freelunch) |
 | [OriginLock](https://saharshkumar7.github.io/originlock/) | Firewall for AI agents that blocks private data going to an address a stranger supplied | [GitHub](https://github.com/saharshkumar7/originlock) |
 | [MoneyWise](https://saharshkumar7.github.io/MoneyWise/) | Pocket money and savings tracker for students | [GitHub](https://github.com/saharshkumar7/MoneyWise) |
 | [Rakshak v2](https://saharshkumar7.github.io/Rakshak-v2/) | Shield against scam calls, phishing links, fake UPI codes and expired medicine | [GitHub](https://github.com/saharshkumar7/Rakshak-v2) |
@@ -27,6 +28,7 @@ Plain HTML, CSS and JavaScript. There is no build step.
 | `demos.js` | The small playable demo for each project |
 | `main.js` | Scrolling, dialogs, the postcard form and the GitHub list |
 | `tools/stamps.py` | Draws the stamps and saves them to `assets/stamps` |
+| `tools/name_sdf.py` | Builds the ink texture for the Hindi and English name |
 | `tools/fonts.py` | Downloads the fonts |
 
 To add a project, draw its stamp in `tools/stamps.py`, run the script, then copy one of the project blocks in `index.html`.

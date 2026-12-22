@@ -5,6 +5,34 @@
   const say = (text, lang) => { if (!window.speechSynthesis) return; speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(text); u.lang = lang; u.rate = 0.95; const v = speechSynthesis.getVoices().find((x) => x.lang.replace('_', '-').startsWith(lang.slice(0, 2))); if (v) u.voice = v; speechSynthesis.speak(u) }
   const verdict = (out, cls, title, text = '') => { out.innerHTML = `<b class="${cls}">${title}</b>${text}` }
 
+  { // Freelunch: the Corner Coffee example from its README, with the same numbers
+    const d = demo('freelunch'), fixBtn = d.$('[data-move=fix]'), auto = d.$('[data-move=auto]')
+    let cash, cup, pts, fixed = false, timer
+    const can = { buy: () => cash >= 100, refund: () => cup > 0 && (!fixed || pts >= 10), redeem: () => pts >= 100 }
+    const act = { buy: () => { cash -= 100; cup++; pts += 10 }, refund: () => { cup--; cash += 100; if (fixed) pts -= 10 }, redeem: () => { pts -= 100; cash += 10 } }
+    const show = () => {
+      d.$('[data-v=cash]').textContent = '₹' + cash; d.$('[data-v=cup]').textContent = cup; d.$('[data-v=pts]').textContent = pts
+      for (const k in can) d.$(`[data-move=${k}]`).disabled = !can[k]() || !!timer
+      if (cash > 100) verdict(d.out, 'no', `₹${cash - 100} for nothing`, 'And you could do it again, forever.')
+      else if (fixed) verdict(d.out, 'ok', 'Closed', 'A refund now takes its 10 points back, so no order of moves wins.')
+      else if (pts >= 50 && !cup) verdict(d.out, 'mid', 'You’re onto something', 'You have your money back, and you kept the points.')
+      else verdict(d.out, '', 'Start with ₹100', 'Buy, refund and redeem in any order you like.')
+    }
+    const reset = () => { clearInterval(timer); timer = 0; cash = 100; cup = 0; pts = 0; auto.textContent = 'Show me the trick'; show() }
+    d.$$('[data-move]').forEach((b) => b.addEventListener('click', () => {
+      const m = b.dataset.move
+      if (m === 'fix') { fixed = !fixed; fixBtn.setAttribute('aria-pressed', fixed); fixBtn.textContent = fixed ? 'Undo the fix' : 'Apply the fix'; reset(); return }
+      if (m !== 'auto') { if (can[m]()) act[m](); show(); return }
+      if (timer) { reset(); return }
+      reset(); let n = 0; auto.textContent = 'Stop'
+      timer = setInterval(() => {
+        if (n < 20) act[n % 2 ? 'refund' : 'buy']()
+        else { clearInterval(timer); timer = 0; auto.textContent = 'Again'; if (can.redeem()) act.redeem() }
+        n++; show()
+      }, 130)
+    }))
+    reset()
+  }
   { // OriginLock: block only when an untrusted source chose the address AND the data is private
     const d = demo('originlock')
     const run = () => {
