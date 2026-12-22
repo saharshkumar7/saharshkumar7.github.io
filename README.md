@@ -6,6 +6,7 @@ Home page for my projects: https://saharshkumar7.github.io/
 
 | Project | What it does | Code |
 |---|---|---|
+| [OriginLock](https://saharshkumar7.github.io/originlock/) | Firewall for AI agents that blocks private data going to an address a stranger supplied | [GitHub](https://github.com/saharshkumar7/originlock) |
 | [MoneyWise](https://saharshkumar7.github.io/MoneyWise/) | Pocket money and savings tracker for students | [GitHub](https://github.com/saharshkumar7/MoneyWise) |
 | [Rakshak v2](https://saharshkumar7.github.io/Rakshak-v2/) | Shield against scam calls, phishing links, fake UPI codes and expired medicine | [GitHub](https://github.com/saharshkumar7/Rakshak-v2) |
 | [Khadya Disha](https://saharshkumar7.github.io/khadya-disha/) | Voice-first guide to an FSSAI food registration or licence | [GitHub](https://github.com/saharshkumar7/khadya-disha) |
