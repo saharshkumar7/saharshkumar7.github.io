@@ -35,7 +35,7 @@
     const run = () => {
       const s = r.value / 10, x = 78 + s * 54
       d.$('.road__car').setAttribute('transform', `translate(${x} 0)`); d.$('.road__gap').setAttribute('d', `M64 50H${x - 8}`)
-      if (s < 1.5) verdict(d.out, 'no', `${s.toFixed(1)} seconds: dangerous`, 'Any slower and they would have met.')
+      if (s < 1.5) verdict(d.out, 'no', `${s.toFixed(1)} seconds: dangerous`, 'A moment sooner and they would have met.')
       else if (s < 3) verdict(d.out, 'mid', `${s.toFixed(1)} seconds: near-miss`, 'Close enough to count, so the app flags it for review.')
       else verdict(d.out, 'ok', `${s.toFixed(1)} seconds: clear`, 'Enough room for everyone.')
     }
