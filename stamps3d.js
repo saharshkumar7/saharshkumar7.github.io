@@ -95,9 +95,10 @@
     [-0.78, 0.12, -60, -0.3, 0.3, -0.24, 0.96], [0.98, 0.42, -120, 0.3, -0.5, 0.3, 0.8], [-0.24, 0.82, -170, 0.2, 0.3, -0.2, 0.8], [-0.98, 0.72, -140, -0.2, 0.5, -0.3, 0.8], [-1.6, 0.3, -140, 0, 0, 0, 0.6],
   ]
   const D = 1500
+  let sharp = Math.min(devicePixelRatio || 1, 2), last = 0, slow = 0
   let W, H, cols, rowCount, cell, poses, em, left, right, top, sheetY, onName
   const size = () => {
-    const d = Math.min(devicePixelRatio || 1, 2); W = canvas.clientWidth; H = canvas.clientHeight
+    const d = sharp; W = canvas.clientWidth; H = canvas.clientHeight
     canvas.width = W * d; canvas.height = H * d; gl.viewport(0, 0, canvas.width, canvas.height)
     const tall = W < H * 0.9; cols = tall ? 3 : 5; poses = tall ? TALL : WIDE; onName = tall ? {} : ON_NAME
     rowCount = tall ? 3 : 2; const y = head.offsetTop + head.offsetHeight + 14
@@ -177,7 +178,10 @@
   const frame = (now) => {
     requestAnimationFrame(frame)
     const box = stage.getBoundingClientRect()
-    if (box.bottom < 0) return
+    if (box.bottom < 0) { last = 0; return }
+    // On a slow GPU, draw fewer pixels instead of dropping frames
+    if (last && now - last < 250) { slow += now - last > 21 ? 1 : -0.6; if (slow < 0) slow = 0; if (slow > 28 && sharp > 0.8) { sharp = Math.max(0.8, sharp * 0.8); slow = 0; size() } }
+    last = now
     p = clamp(-box.top / (box.height - H))
     const t = now / 1000, up = p * H * 2.7
     hero.style.transform = `translateY(${-up}px)`; hero.style.visibility = p > 0.42 ? 'hidden' : ''

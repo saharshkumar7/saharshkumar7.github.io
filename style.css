@@ -340,3 +340,4 @@ p,li{text-wrap:pretty}
 .a-loop{transform-box:view-box;transform-origin:200px 214px;animation-name:spin;animation-duration:9s;animation-timing-function:linear}
 .a-lid2{animation-name:lid;animation-duration:3.4s;transform-origin:50% 100%}
 .a-tag{transform-origin:20% 0;animation-name:tag;animation-duration:2.4s}@keyframes tag{0%,100%{transform:rotate(-7deg)}50%{transform:rotate(11deg)}}
+h1{user-select:none;-webkit-user-select:none}
