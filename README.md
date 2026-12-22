@@ -16,6 +16,21 @@ Home page for my projects: https://saharshkumar7.github.io/
 | [Apple at 50](https://saharshkumar7.github.io/Apple-at-50/) | Apple-inspired web experience in plain HTML, CSS and JavaScript | [GitHub](https://github.com/saharshkumar7/Apple-at-50) |
 | [Rakshak](https://saharshkumar7.github.io/Rakshak/) | The first version of Rakshak | [GitHub](https://github.com/saharshkumar7/Rakshak) |
 
+## How the site is made
+
+Plain HTML, CSS and JavaScript. There is no build step.
+
+| File | What it does |
+|---|---|
+| `index.html` | All the content |
+| `stamps3d.js` | The 3D stamps in the hero (WebGL2). Without WebGL it shows a normal grid |
+| `demos.js` | The small playable demo for each project |
+| `main.js` | Scrolling, dialogs, the postcard form and the GitHub list |
+| `tools/stamps.py` | Draws the stamps and saves them to `assets/stamps` |
+| `tools/fonts.py` | Downloads the fonts |
+
+To add a project, draw its stamp in `tools/stamps.py`, run the script, then copy one of the project blocks in `index.html`.
+
 ## How the redirects work
 
 GitHub Pages addresses are case-sensitive. `404.html` and `redirect.js` send links with the wrong capitals, or a project's old name, to the right place.

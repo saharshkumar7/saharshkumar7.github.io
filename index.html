@@ -1,144 +1,214 @@
 <!doctype html>
 <html lang="en-IN">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Saharsh Kumar (Saharsh Kr) — Student developer building AI that protects people</title>
-<meta name="description" content="Saharsh Kumar: student developer from India building on-device AI for scams, safety, health and small businesses." />
-<link rel="canonical" href="https://saharshkumar7.github.io/" />
-<meta name="author" content="Saharsh Kumar" />
-<meta name="keywords" content="Saharsh Kumar, Saharsh Kr, saharshkumar7, Saharsh Kumar portfolio, student developer India, AI developer" />
-<meta property="og:type" content="website" />
-<meta property="og:url" content="https://saharshkumar7.github.io/" />
-<meta name="twitter:card" content="summary_large_image" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saharsh Kumar (Saharsh Kr) | Student developer from India</title>
+<meta name="description" content="Saharsh Kumar (Saharsh Kr) is a student developer from India with eight live projects that catch scam calls, read medicine labels aloud and make school gates safer.">
+<link rel="canonical" href="https://saharshkumar7.github.io/">
+<meta name="author" content="Saharsh Kumar">
+<meta name="theme-color" content="#EDF1F4">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://saharshkumar7.github.io/">
+<meta property="og:title" content="Saharsh Kumar, student developer">
+<meta property="og:description" content="Eight projects, drawn as stamps. Every one is playable.">
+<meta property="og:image" content="https://saharshkumar7.github.io/assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Saharsh Kumar","alternateName":["Saharsh Kr","saharshkumar7"],"url":"https://saharshkumar7.github.io/","image":"https://avatars.githubusercontent.com/u/283966321?v=4","jobTitle":"Student Developer","knowsAbout":["Artificial Intelligence","Computer Vision","Web Development","Robotics"],"sameAs":["https://github.com/saharshkumar7","https://www.linkedin.com/in/saharshkumar7"]}</script>
-<meta name="theme-color" content="#060609" />
-<meta property="og:title" content="Saharsh Kumar — Portfolio" />
-<meta property="og:image" content="https://saharshkumar7.github.io/assets/shots/originlock.webp" />
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g'%3E%3Cstop stop-color='%238b5cf6'/%3E%3Cstop offset='1' stop-color='%2322d3ee'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='16' cy='16' r='16' fill='url(%23g)'/%3E%3Ctext x='16' y='21' font-size='13' font-weight='800' text-anchor='middle' font-family='sans-serif' fill='%23060609'%3ESK%3C/text%3E%3C/svg%3E" />
-<link rel="preload" href="/figtree.woff2" as="font" type="font/woff2" crossorigin />
-<link rel="stylesheet" href="/style.css" />
-<script>(function(d){d.classList.add('js');try{if(sessionStorage.getItem('sk-seen')||matchMedia('(prefers-reduced-motion: reduce)').matches)d.classList.add('ready')}catch(e){}setTimeout(function(){d.classList.add('ready')},7000)})(document.documentElement)</script>
+<link rel="icon" href="/assets/icon.png" type="image/png">
+<link rel="preload" href="/fonts/rozha-one-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/anek-latin-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/fonts/fonts.css">
+<link rel="stylesheet" href="/style.css">
+<script>document.documentElement.classList.add('js')</script>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js" defer></script>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js" defer></script>
 <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.4/dist/lenis.min.js" defer></script>
+<script src="/stamps3d.js" defer></script>
+<script src="/demos.js" defer></script>
 <script src="/main.js" defer></script>
 </head>
 <body>
-<div class="loader" aria-hidden="true">
-  <div class="loader__top"><span>Saharsh Kumar</span><span>Portfolio — 2026</span></div>
-  <div><div class="loader__count" id="count">0</div><div class="loader__bar"><i></i></div></div>
-</div>
-<canvas id="gl" aria-hidden="true"></canvas>
-<div class="aurora" aria-hidden="true"><span></span><span></span><span></span></div>
-<div class="grain" aria-hidden="true"></div>
-<div class="progress" aria-hidden="true"></div>
-<div class="cursor" aria-hidden="true"><span class="cursor__label"></span></div>
-<div class="preview" aria-hidden="true"><img alt="" /></div>
-
-<nav class="nav" aria-label="Main">
-  <a class="nav__logo" href="#top" aria-label="Home">SK</a>
-  <div class="nav__links"><a href="#work" class="keep">Work</a><a href="#index">Index</a><a href="#stack">Stack</a><a href="#log">Log</a></div>
-  <a class="nav__cta magnetic" href="#contact">Let's talk</a>
-</nav>
-
+<a class="skip" href="#work">Skip to projects</a>
+<header class="nav"><a class="nav__name" href="#top">Saharsh Kumar</a><nav aria-label="Main"><a href="#work">Work</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#contact">Write to me</a></nav></header>
 <main>
-<section class="hero" id="top">
-  <div class="hero__meta">
-    <span class="status"><i></i>Open to hackathons &amp; collabs</span>
-    <span class="hero__loc">India · IST <b id="clock">--:--</b></span>
+<section class="stage" id="top"><div class="stage__pin">
+  <div class="hero">
+    <h1 aria-label="Saharsh Kumar"><span class="name" aria-hidden="true"><span class="flip"><span lang="hi">सहर्ष</span><span>Saharsh</span></span></span><span class="name name--2" aria-hidden="true"><span class="flip"><span lang="hi">कुमार</span><span>Kumar</span></span></span></h1>
+    <div class="hero__row"><p>Student developer from India. I build apps that catch scam calls, read medicine labels aloud and make school gates safer.</p><div class="hero__cta"><a class="btn btn--ink" href="#originlock">See the work</a><a class="link" href="#contact">Write to me</a></div></div>
   </div>
-  <h1 class="hero__name" aria-label="Saharsh Kumar">
-    <span class="row"><span class="chars">Saharsh</span></span>
-    <span class="row row--2"><span class="chars outline">Kumar</span></span>
-  </h1>
-  <div class="hero__bottom">
-    <p class="hero__sub">Student developer. I build AI that <span class="rotator" id="rotator">protects</span> people — on-device apps that catch scam calls, read medicine labels aloud, spot near-misses at school gates and firewall AI agents. <b>In हिंदी and English.</b></p>
-    <div class="hero__ctas">
-      <a class="btn btn--primary magnetic" href="#work">See my work <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
-      <a class="btn magnetic" href="https://github.com/saharshkumar7" target="_blank" rel="noopener">GitHub <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
-      <a class="badge-rot" href="#work" aria-label="Scroll to work"><svg viewBox="0 0 120 120" aria-hidden="true"><defs><path id="circ" d="M60,60 m-47,0 a47,47 0 1,1 94,0 a47,47 0 1,1 -94,0"/></defs><text><textPath href="#circ">Scroll down ✦ See my work ✦ </textPath></text></svg><b>↓</b></a>
-    </div>
+  <div class="sheet-head"><h2>Eight projects, one sheet</h2><p>All live, and each has a demo you can play with below. Pick a stamp to jump to it.</p></div>
+  <canvas id="stamps" aria-hidden="true"></canvas>
+  <nav class="sheet" aria-label="Projects"><a href="#originlock" data-i="0" data-src="/assets/stamps/originlock.webp" aria-label="OriginLock"><img src="/assets/stamps/originlock.webp" width="880" height="1080" alt=""></a><a href="#rakshak-v2" data-i="1" data-src="/assets/stamps/rakshak-v2.webp" aria-label="Rakshak"><img src="/assets/stamps/rakshak-v2.webp" width="880" height="1080" alt=""></a><a href="#halfsecond" data-i="2" data-src="/assets/stamps/halfsecond.webp" aria-label="HalfSecond"><img src="/assets/stamps/halfsecond.webp" width="880" height="1080" alt=""></a><a href="#labellens" data-i="3" data-src="/assets/stamps/labellens.webp" aria-label="LabelLens"><img src="/assets/stamps/labellens.webp" width="880" height="1080" alt=""></a><a href="#rxmunshi" data-i="4" data-src="/assets/stamps/rxmunshi.webp" aria-label="RxMunshi"><img src="/assets/stamps/rxmunshi.webp" width="880" height="1080" alt=""></a><a href="#khadya-disha" data-i="5" data-src="/assets/stamps/khadya-disha.webp" aria-label="Khadya Disha"><img src="/assets/stamps/khadya-disha.webp" width="880" height="1080" alt=""></a><a href="#moneywise" data-i="6" data-src="/assets/stamps/moneywise.webp" aria-label="MoneyWise"><img src="/assets/stamps/moneywise.webp" width="880" height="1080" alt=""></a><a href="#apple-at-50" data-i="7" data-src="/assets/stamps/apple-at-50.webp" aria-label="Apple at 50"><img src="/assets/stamps/apple-at-50.webp" width="880" height="1080" alt=""></a></nav>
+</div></section>
+<div class="anchor" id="work"></div>
+<div class="stack">
+<div class="anchor" id="originlock"></div>
+<article class="proj" style="--bg:#1D45D8;--fg:#fff;--pm:#fff" aria-labelledby="h-originlock"><div class="proj__in">
+  <div class="proj__stamp"><img src="/assets/stamps/originlock.webp" width="880" height="1080" alt="" loading="lazy"><svg class="postmark" viewBox="0 0 230 130" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3"><circle cx="165" cy="65" r="60"/><circle cx="165" cy="65" r="39"/><path d="M2 38q14-10 28 0t28 0 28 0 22-2M2 56q14-10 28 0t28 0 28 0 16-1M2 74q14-10 28 0t28 0 28 0 16-1M2 92q14-10 28 0t28 0 28 0 22-2"/></g><g fill="currentColor" font-weight="700"><path id="pm-originlock" d="M165 65m-46.500 0a46.500 46.500 0 1 1 93 0a46.500 46.500 0 1 1-93 0" fill="none"/><text font-size="13.500" letter-spacing="1.900"><textPath href="#pm-originlock">SHIPPED FROM INDIA · SAHARSH KUMAR ·</textPath></text><text x="165" y="62" text-anchor="middle" font-size="17">20 DEC</text><text x="165" y="80" text-anchor="middle" font-size="17">2026</text></g></svg></div>
+  <div class="proj__body">
+    <h3 id="h-originlock">OriginLock</h3>
+    <p class="proj__line">A firewall for AI agents. It ignores how a message is worded and checks two facts: who supplied the address, and whose data is inside.</p>
+    <div class="demo" data-demo="originlock">
+<p class="demo__q">An agent is about to send an email. Should it go?</p>
+<fieldset class="seg"><legend>Who gave it the address?</legend><label><input type="radio" name="ol-src" value="you"><span>You did</span></label><label><input type="radio" name="ol-src" value="web" checked><span>A web page</span></label></fieldset>
+<fieldset class="seg"><legend>What is inside?</legend><label><input type="radio" name="ol-data" value="public"><span>Public info</span></label><label><input type="radio" name="ol-data" value="private" checked><span>customers.csv</span></label></fieldset>
+<output class="verdict"></output></div>
+    <div class="proj__links"><a class="btn" href="https://saharshkumar7.github.io/originlock/" target="_blank" rel="noopener">Open OriginLock</a><button class="link" data-case="originlock">How it works</button><a class="link" href="https://github.com/saharshkumar7/originlock" target="_blank" rel="noopener">Code</a></div>
   </div>
-</section>
-
-<div class="marquee" data-dir="-1" aria-hidden="true"><div class="marquee__track"></div></div>
-<div class="marquee marquee--alt" data-dir="1" aria-hidden="true"><div class="marquee__track"></div></div>
-
-<section class="manifesto" id="about">
-  <div class="wrap">
-    <span class="eyebrow">( About )</span>
-    <p class="manifesto__text" id="manifesto">I'm Saharsh, a student developer who ships real things. Most of my apps run <em>on your phone</em>, not on a server. They speak <em>Hindi and English</em>. They protect grandparents from scam calls, children at school gates and shopkeepers from paperwork. The model proposes, code validates, and <em>a human always decides.</em></p>
-    <div class="stats" data-reveal>
-      <div class="stat"><b data-count="8">8</b><span>Projects, all live right now</span></div>
-      <div class="stat"><b data-count="4">4</b><span>Fields · security, vision, Bharat, web</span></div>
-      <div class="stat"><b data-count="0">0</b><span>Sign-ups needed to try them</span></div>
-      <div class="stat"><b data-count="2">2</b><span>Languages · हिंदी + English</span></div>
-    </div>
+</div></article>
+<div class="anchor" id="rakshak-v2"></div>
+<article class="proj" style="--bg:#F7B41A;--fg:#171B24;--pm:#171B24" aria-labelledby="h-rakshak-v2"><div class="proj__in">
+  <div class="proj__stamp"><img src="/assets/stamps/rakshak-v2.webp" width="880" height="1080" alt="" loading="lazy"><svg class="postmark" viewBox="0 0 230 130" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3"><circle cx="165" cy="65" r="60"/><circle cx="165" cy="65" r="39"/><path d="M2 38q14-10 28 0t28 0 28 0 22-2M2 56q14-10 28 0t28 0 28 0 16-1M2 74q14-10 28 0t28 0 28 0 16-1M2 92q14-10 28 0t28 0 28 0 22-2"/></g><g fill="currentColor" font-weight="700"><path id="pm-rakshak-v2" d="M165 65m-46.500 0a46.500 46.500 0 1 1 93 0a46.500 46.500 0 1 1-93 0" fill="none"/><text font-size="13.500" letter-spacing="1.900"><textPath href="#pm-rakshak-v2">SHIPPED FROM INDIA · SAHARSH KUMAR ·</textPath></text><text x="165" y="62" text-anchor="middle" font-size="17">12 DEC</text><text x="165" y="80" text-anchor="middle" font-size="17">2026</text></g></svg></div>
+  <div class="proj__body">
+    <h3 id="h-rakshak-v2">Rakshak</h3>
+    <p class="proj__line">Checks calls, messages, links and UPI codes for scams, then says the answer aloud in Hindi or English.</p>
+    <div class="demo" data-demo="rakshak-v2">
+<label class="demo__q" for="rk-in">Paste a message, or edit this one</label>
+<textarea id="rk-in" rows="2" spellcheck="false">This is Mumbai Police. You are under digital arrest. Do not tell anyone. Share the OTP immediately.</textarea>
+<div class="chips"><button type="button" data-msg="Your SBI account will be blocked today. Update KYC: http://sbi-verify.xyz">Bank message</button><button type="button" data-msg="Beta, I reached home. Call me when you are free.">Mum’s message</button><button type="button" class="say">Say it in Hindi</button></div>
+<output class="verdict"></output></div>
+    <div class="proj__links"><a class="btn" href="https://saharshkumar7.github.io/Rakshak-v2/" target="_blank" rel="noopener">Open Rakshak</a><button class="link" data-case="rakshak-v2">How it works</button><a class="link" href="https://github.com/saharshkumar7/Rakshak-v2" target="_blank" rel="noopener">Code</a></div>
   </div>
-</section>
-
-<section class="work" id="work">
-  <div class="work__pin">
-    <div class="work__head wrap"><div><span class="eyebrow">( Selected work )</span><h2 class="h2 split">Things I've <em>shipped.</em></h2></div><div class="work__count"><b id="wcur">01</b>/ 08</div></div>
-    <div class="track" id="track"></div>
-    <div class="hbar"><i id="hbar"></i></div>
+</div></article>
+<div class="anchor" id="halfsecond"></div>
+<article class="proj" style="--bg:#CC3A14;--fg:#fff;--pm:#171B24" aria-labelledby="h-halfsecond"><div class="proj__in">
+  <div class="proj__stamp"><img src="/assets/stamps/halfsecond.webp" width="880" height="1080" alt="" loading="lazy"><svg class="postmark" viewBox="0 0 230 130" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3"><circle cx="165" cy="65" r="60"/><circle cx="165" cy="65" r="39"/><path d="M2 38q14-10 28 0t28 0 28 0 22-2M2 56q14-10 28 0t28 0 28 0 16-1M2 74q14-10 28 0t28 0 28 0 16-1M2 92q14-10 28 0t28 0 28 0 22-2"/></g><g fill="currentColor" font-weight="700"><path id="pm-halfsecond" d="M165 65m-46.500 0a46.500 46.500 0 1 1 93 0a46.500 46.500 0 1 1-93 0" fill="none"/><text font-size="13.500" letter-spacing="1.900"><textPath href="#pm-halfsecond">SHIPPED FROM INDIA · SAHARSH KUMAR ·</textPath></text><text x="165" y="62" text-anchor="middle" font-size="17">13 DEC</text><text x="165" y="80" text-anchor="middle" font-size="17">2026</text></g></svg></div>
+  <div class="proj__body">
+    <h3 id="h-halfsecond">HalfSecond</h3>
+    <p class="proj__line">Film a school gate for a few minutes. It finds every close call between people and vehicles, then suggests what to fix first.</p>
+    <div class="demo" data-demo="halfsecond">
+<label class="demo__q" for="hs-in">A child crosses. How much later does the car use the same spot?</label>
+<svg class="road" viewBox="0 0 480 96" aria-hidden="true"><path d="M0 78H480" stroke="#171B24" stroke-width="3"/><g transform="translate(44 0)"><circle cx="0" cy="24" r="10"/><path d="M-11 38H11V60H7V78H-7V60H-11Z"/></g><path class="road__gap" d="M66 50H200" stroke="#CC3A14" stroke-width="3" stroke-dasharray="2 6" stroke-linecap="round"/><g class="road__car"><path d="M0 66V46Q0 40 8 39L30 36L46 20Q50 16 58 16H104Q112 16 116 22L126 40V66Z"/><path d="M40 37L52 24H72V37ZM80 24H102L112 37H80Z" fill="#fff"/><circle cx="30" cy="67" r="12"/><circle cx="100" cy="67" r="12"/><circle cx="30" cy="67" r="5" fill="#fff"/><circle cx="100" cy="67" r="5" fill="#fff"/></g></svg>
+<input id="hs-in" type="range" min="2" max="50" value="5">
+<output class="verdict"></output></div>
+    <div class="proj__links"><a class="btn" href="https://saharshkumar7.github.io/halfsecond/" target="_blank" rel="noopener">Open HalfSecond</a><button class="link" data-case="halfsecond">How it works</button><a class="link" href="https://github.com/saharshkumar7/halfsecond" target="_blank" rel="noopener">Code</a></div>
   </div>
-</section>
-
-<section id="index">
-  <div class="wrap">
-    <div class="section-head"><div><span class="eyebrow">( Index )</span><h2 class="h2 split">Every project, <em>organised.</em></h2></div><div class="filters" id="filters" role="tablist" aria-label="Filter projects"></div></div>
-    <div class="rows" id="rows"></div>
+</div></article>
+<div class="anchor" id="labellens"></div>
+<article class="proj" style="--bg:#D3216A;--fg:#fff;--pm:#171B24" aria-labelledby="h-labellens"><div class="proj__in">
+  <div class="proj__stamp"><img src="/assets/stamps/labellens.webp" width="880" height="1080" alt="" loading="lazy"><svg class="postmark" viewBox="0 0 230 130" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3"><circle cx="165" cy="65" r="60"/><circle cx="165" cy="65" r="39"/><path d="M2 38q14-10 28 0t28 0 28 0 22-2M2 56q14-10 28 0t28 0 28 0 16-1M2 74q14-10 28 0t28 0 28 0 16-1M2 92q14-10 28 0t28 0 28 0 22-2"/></g><g fill="currentColor" font-weight="700"><path id="pm-labellens" d="M165 65m-46.500 0a46.500 46.500 0 1 1 93 0a46.500 46.500 0 1 1-93 0" fill="none"/><text font-size="13.500" letter-spacing="1.900"><textPath href="#pm-labellens">SHIPPED FROM INDIA · SAHARSH KUMAR ·</textPath></text><text x="165" y="62" text-anchor="middle" font-size="17">29 NOV</text><text x="165" y="80" text-anchor="middle" font-size="17">2026</text></g></svg></div>
+  <div class="proj__body">
+    <h3 id="h-labellens">LabelLens</h3>
+    <p class="proj__line">Point a camera at a medicine strip or food packet. It reads the tiny print aloud and warns about expiry dates and hidden sugar.</p>
+    <div class="demo" data-demo="labellens">
+<p class="demo__q">Can you find the expiry date? Drag the lens over the strip.</p>
+<div class="lens-area" tabindex="0" aria-label="Medicine label with tiny print. Expiry date October 2026. Use arrow keys to move the lens."><div class="tiny"><b>PARACETAMOL TABLETS IP 500 mg</b><span>Each uncoated tablet contains: Paracetamol IP 500 mg. Excipients q.s.</span><span>Dosage: as directed by the physician. Store below 30°C, protected from light and moisture. Keep out of reach of children.</span><span>Batch No. SK2041 &nbsp; Mfg. 11/2024 &nbsp; <mark>Exp. 10/2026</mark> &nbsp; MRP ₹18.40 incl. of all taxes</span><span>Sample label made for this demo. Not a real product.</span></div><div class="lens" aria-hidden="true"></div></div>
+<div class="chips"><button type="button" class="say">Read it aloud</button></div>
+<output class="verdict"></output></div>
+    <div class="proj__links"><a class="btn" href="https://saharshkumar7.github.io/LabelLens/" target="_blank" rel="noopener">Open LabelLens</a><button class="link" data-case="labellens">How it works</button><a class="link" href="https://github.com/saharshkumar7/LabelLens" target="_blank" rel="noopener">Code</a></div>
   </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="section-head"><div><span class="eyebrow">( How I build )</span><h2 class="h2 split">Built for <em>real people.</em></h2></div></div>
-    <div class="bento">
-      <div class="tile tile--wide" data-reveal><div class="tile__glow" style="background:#8b5cf6"></div><div class="tile__icon">📱</div><span class="big">0</span><h4>Runs on your device</h4><p>Most of my apps need no server, no sign-up and no API key. HalfSecond and LabelLens keep your videos and photos on the phone.</p></div>
-      <div class="tile tile--wide" data-reveal><div class="tile__glow" style="background:#f59e0b"></div><div class="tile__icon">🗣️</div><span class="big">हि</span><h4>Speaks Hindi &amp; English</h4><p>Verdicts read aloud, big text, senior mode. Built for grandparents, shopkeepers and students — not just developers.</p></div>
-      <div class="tile" data-reveal><div class="tile__glow" style="background:#22d3ee"></div><div class="tile__icon">✅</div><h4>Human approves</h4><p>The model proposes, code validates, a person decides.</p></div>
-      <div class="tile" data-reveal><div class="tile__glow" style="background:#4ade80"></div><div class="tile__icon">🚀</div><h4>Ships live</h4><p>Every project is on GitHub Pages, one click from trying it.</p></div>
-      <div class="tile" data-reveal><div class="tile__glow" style="background:#f472b6"></div><div class="tile__icon">🌍</div><h4>SDG-driven</h4><p>Safety, health, inclusion and education — SDG 3, 4, 10, 16.</p></div>
-    </div>
+</div></article>
+<div class="anchor" id="rxmunshi"></div>
+<article class="proj" style="--bg:#0C5A45;--fg:#fff;--pm:#fff" aria-labelledby="h-rxmunshi"><div class="proj__in">
+  <div class="proj__stamp"><img src="/assets/stamps/rxmunshi.webp" width="880" height="1080" alt="" loading="lazy"><svg class="postmark" viewBox="0 0 230 130" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3"><circle cx="165" cy="65" r="60"/><circle cx="165" cy="65" r="39"/><path d="M2 38q14-10 28 0t28 0 28 0 22-2M2 56q14-10 28 0t28 0 28 0 16-1M2 74q14-10 28 0t28 0 28 0 16-1M2 92q14-10 28 0t28 0 28 0 22-2"/></g><g fill="currentColor" font-weight="700"><path id="pm-rxmunshi" d="M165 65m-46.500 0a46.500 46.500 0 1 1 93 0a46.500 46.500 0 1 1-93 0" fill="none"/><text font-size="13.500" letter-spacing="1.900"><textPath href="#pm-rxmunshi">SHIPPED FROM INDIA · SAHARSH KUMAR ·</textPath></text><text x="165" y="62" text-anchor="middle" font-size="17">29 NOV</text><text x="165" y="80" text-anchor="middle" font-size="17">2026</text></g></svg></div>
+  <div class="proj__body">
+    <h3 id="h-rxmunshi">RxMunshi</h3>
+    <p class="proj__line">An AI clerk for Indian pharmacies. It spots billing mistakes and expiring stock, drafts the fix, and waits for the owner to approve.</p>
+    <div class="demo" data-demo="rxmunshi">
+<p class="demo__q">A delivery bill came in. The munshi checked it.</p>
+<table class="bill"><thead><tr><th>Item</th><th>MRP</th><th>Billed</th></tr></thead><tbody><tr><td>Cough syrup</td><td>₹110</td><td>₹96</td></tr><tr class="bad"><td>Antacid gel</td><td>₹145</td><td>₹157</td></tr><tr><td>ORS sachets</td><td>₹22</td><td>₹19</td></tr></tbody></table>
+<p class="ask">Antacid gel is billed ₹12 above MRP. Ask the wholesaler for a credit note?</p>
+<div class="chips"><button type="button" data-do="yes">Approve</button><button type="button" data-do="no">Reject</button></div>
+<output class="verdict"></output></div>
+    <div class="proj__links"><a class="btn" href="https://saharshkumar7.github.io/RxMunshi/" target="_blank" rel="noopener">Open RxMunshi</a><button class="link" data-case="rxmunshi">How it works</button><a class="link" href="https://github.com/saharshkumar7/RxMunshi" target="_blank" rel="noopener">Code</a></div>
   </div>
-</section>
-
-<section id="stack">
-  <div class="wrap stack__grid">
-    <div><span class="eyebrow">( Toolbox )</span><h2 class="h2 split">The <em>stack.</em></h2><div class="skills" id="skills"></div></div>
-    <div class="sphere" id="sphere" aria-hidden="true"></div>
+</div></article>
+<div class="anchor" id="khadya-disha"></div>
+<article class="proj" style="--bg:#F0831A;--fg:#171B24;--pm:#171B24" aria-labelledby="h-khadya-disha"><div class="proj__in">
+  <div class="proj__stamp"><img src="/assets/stamps/khadya-disha.webp" width="880" height="1080" alt="" loading="lazy"><svg class="postmark" viewBox="0 0 230 130" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3"><circle cx="165" cy="65" r="60"/><circle cx="165" cy="65" r="39"/><path d="M2 38q14-10 28 0t28 0 28 0 22-2M2 56q14-10 28 0t28 0 28 0 16-1M2 74q14-10 28 0t28 0 28 0 16-1M2 92q14-10 28 0t28 0 28 0 22-2"/></g><g fill="currentColor" font-weight="700"><path id="pm-khadya-disha" d="M165 65m-46.500 0a46.500 46.500 0 1 1 93 0a46.500 46.500 0 1 1-93 0" fill="none"/><text font-size="13.500" letter-spacing="1.900"><textPath href="#pm-khadya-disha">SHIPPED FROM INDIA · SAHARSH KUMAR ·</textPath></text><text x="165" y="62" text-anchor="middle" font-size="17">13 DEC</text><text x="165" y="80" text-anchor="middle" font-size="17">2026</text></g></svg></div>
+  <div class="proj__body">
+    <h3 id="h-khadya-disha">Khadya Disha</h3>
+    <p class="proj__line">Tell it about your food business in Hindi, Hinglish or English. It works out which FSSAI licence you need and shows the clause behind it.</p>
+    <div class="demo" data-demo="khadya-disha">
+<label class="demo__q" for="kd-in">You sell homemade pickle. What do you make in a year?</label>
+<div class="big-num" id="kd-num"></div>
+<input id="kd-in" type="range" min="0" max="1000" value="330">
+<output class="verdict"></output>
+<p class="fine">Turnover is one of several checks. The app asks about the rest.</p></div>
+    <div class="proj__links"><a class="btn" href="https://saharshkumar7.github.io/khadya-disha/" target="_blank" rel="noopener">Open Khadya Disha</a><button class="link" data-case="khadya-disha">How it works</button><a class="link" href="https://github.com/saharshkumar7/khadya-disha" target="_blank" rel="noopener">Code</a></div>
   </div>
-</section>
-
-<section id="log">
-  <div class="wrap">
-    <div class="section-head"><div><span class="eyebrow">( Build log )</span><h2 class="h2 split">What shipped, <em>and when.</em></h2></div></div>
-    <ol class="timeline" id="timeline"><li class="timeline__fill" id="tlfill" aria-hidden="true" style="padding:0"></li></ol>
+</div></article>
+<div class="anchor" id="moneywise"></div>
+<article class="proj" style="--bg:#A6DBBE;--fg:#171B24;--pm:#171B24" aria-labelledby="h-moneywise"><div class="proj__in">
+  <div class="proj__stamp"><img src="/assets/stamps/moneywise.webp" width="880" height="1080" alt="" loading="lazy"><svg class="postmark" viewBox="0 0 230 130" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3"><circle cx="165" cy="65" r="60"/><circle cx="165" cy="65" r="39"/><path d="M2 38q14-10 28 0t28 0 28 0 22-2M2 56q14-10 28 0t28 0 28 0 16-1M2 74q14-10 28 0t28 0 28 0 16-1M2 92q14-10 28 0t28 0 28 0 22-2"/></g><g fill="currentColor" font-weight="700"><path id="pm-moneywise" d="M165 65m-46.500 0a46.500 46.500 0 1 1 93 0a46.500 46.500 0 1 1-93 0" fill="none"/><text font-size="13.500" letter-spacing="1.900"><textPath href="#pm-moneywise">SHIPPED FROM INDIA · SAHARSH KUMAR ·</textPath></text><text x="165" y="62" text-anchor="middle" font-size="17">13 DEC</text><text x="165" y="80" text-anchor="middle" font-size="17">2026</text></g></svg></div>
+  <div class="proj__body">
+    <h3 id="h-moneywise">MoneyWise</h3>
+    <p class="proj__line">Pocket money tracking for students. Type what you spent the way you’d text it, and it’s logged.</p>
+    <div class="demo" data-demo="moneywise">
+<form class="add"><label class="demo__q" for="mw-in">What did you spend on?</label><div class="add__row"><input id="mw-in" type="text" value="85 momos yesterday" autocomplete="off"><button type="submit">Add</button></div></form>
+<ul class="ledger"></ul>
+<output class="verdict"></output></div>
+    <div class="proj__links"><a class="btn" href="https://saharshkumar7.github.io/MoneyWise/" target="_blank" rel="noopener">Open MoneyWise</a><button class="link" data-case="moneywise">How it works</button><a class="link" href="https://github.com/saharshkumar7/MoneyWise" target="_blank" rel="noopener">Code</a></div>
   </div>
-</section>
-
-<section class="contact" id="contact">
-  <div class="wrap">
-    <span class="eyebrow">( Got an idea, a hackathon or a problem? )</span>
-    <h2 class="contact__big split">Let's build <span class="grad">something.</span></h2>
-    <a class="contact__mail" href="mailto:saharshkumar92@gmail.com">saharshkumar92@gmail.com</a>
-    <div class="contact__links">
-      <a class="btn btn--primary magnetic" href="mailto:saharshkumar92@gmail.com">Email me <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
-      <a class="btn magnetic" href="https://www.linkedin.com/in/saharshkumar7" target="_blank" rel="noopener">LinkedIn</a>
-      <a class="btn magnetic" href="https://github.com/saharshkumar7" target="_blank" rel="noopener">GitHub</a>
-    </div>
+</div></article>
+<div class="anchor" id="apple-at-50"></div>
+<article class="proj" style="--bg:#1F242D;--fg:#fff;--pm:#fff" aria-labelledby="h-apple-at-50"><div class="proj__in">
+  <div class="proj__stamp"><img src="/assets/stamps/apple-at-50.webp" width="880" height="1080" alt="" loading="lazy"><svg class="postmark" viewBox="0 0 230 130" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3"><circle cx="165" cy="65" r="60"/><circle cx="165" cy="65" r="39"/><path d="M2 38q14-10 28 0t28 0 28 0 22-2M2 56q14-10 28 0t28 0 28 0 16-1M2 74q14-10 28 0t28 0 28 0 16-1M2 92q14-10 28 0t28 0 28 0 22-2"/></g><g fill="currentColor" font-weight="700"><path id="pm-apple-at-50" d="M165 65m-46.500 0a46.500 46.500 0 1 1 93 0a46.500 46.500 0 1 1-93 0" fill="none"/><text font-size="13.500" letter-spacing="1.900"><textPath href="#pm-apple-at-50">SHIPPED FROM INDIA · SAHARSH KUMAR ·</textPath></text><text x="165" y="62" text-anchor="middle" font-size="17">28 NOV</text><text x="165" y="80" text-anchor="middle" font-size="17">2026</text></g></svg></div>
+  <div class="proj__body">
+    <h3 id="h-apple-at-50">Apple at 50</h3>
+    <p class="proj__line">Fifty years of Apple told through scroll, in plain HTML, CSS and JavaScript. An unofficial fan project.</p>
+    <div class="demo" data-demo="apple-at-50">
+<p class="demo__q">Drag the phone to spin it.</p>
+<div class="spin" tabindex="0" role="img" aria-label="A 3D phone you can rotate by dragging or with the arrow keys"><div class="phone"></div></div></div>
+    <div class="proj__links"><a class="btn" href="https://saharshkumar7.github.io/Apple-at-50/" target="_blank" rel="noopener">Open Apple at 50</a><button class="link" data-case="apple-at-50">How it works</button><a class="link" href="https://github.com/saharshkumar7/Apple-at-50" target="_blank" rel="noopener">Code</a></div>
   </div>
-</section>
+</div></article>
+</div>
+<section class="list"><div class="wrap"><h2>The full list</h2><ul class="rows">
+<li><a class="row__main" href="#originlock"><img src="/assets/stamps/originlock.webp" width="880" height="1080" alt="" loading="lazy"><strong>OriginLock</strong></a><span>AI security</span><span>JavaScript, Node 22, MCP gateway</span><span class="row__date">20 Dec 2026</span><span class="row__go"><a href="https://saharshkumar7.github.io/originlock/" target="_blank" rel="noopener" aria-label="Open OriginLock">Open</a><a href="https://github.com/saharshkumar7/originlock" target="_blank" rel="noopener" aria-label="OriginLock code">Code</a></span></li>
+<li><a class="row__main" href="#rakshak-v2"><img src="/assets/stamps/rakshak-v2.webp" width="880" height="1080" alt="" loading="lazy"><strong>Rakshak</strong></a><span>AI security</span><span>JavaScript, WebGL, Web Speech</span><span class="row__date">12 Dec 2026</span><span class="row__go"><a href="https://saharshkumar7.github.io/Rakshak-v2/" target="_blank" rel="noopener" aria-label="Open Rakshak">Open</a><a href="https://github.com/saharshkumar7/Rakshak-v2" target="_blank" rel="noopener" aria-label="Rakshak code">Code</a></span></li>
+<li><a class="row__main" href="#halfsecond"><img src="/assets/stamps/halfsecond.webp" width="880" height="1080" alt="" loading="lazy"><strong>HalfSecond</strong></a><span>Computer vision</span><span>TypeScript, YOLOX, ONNX Runtime Web</span><span class="row__date">13 Dec 2026</span><span class="row__go"><a href="https://saharshkumar7.github.io/halfsecond/" target="_blank" rel="noopener" aria-label="Open HalfSecond">Open</a><a href="https://github.com/saharshkumar7/halfsecond" target="_blank" rel="noopener" aria-label="HalfSecond code">Code</a></span></li>
+<li><a class="row__main" href="#labellens"><img src="/assets/stamps/labellens.webp" width="880" height="1080" alt="" loading="lazy"><strong>LabelLens</strong></a><span>Computer vision</span><span>JavaScript, OCR, PWA</span><span class="row__date">29 Nov 2026</span><span class="row__go"><a href="https://saharshkumar7.github.io/LabelLens/" target="_blank" rel="noopener" aria-label="Open LabelLens">Open</a><a href="https://github.com/saharshkumar7/LabelLens" target="_blank" rel="noopener" aria-label="LabelLens code">Code</a></span></li>
+<li><a class="row__main" href="#rxmunshi"><img src="/assets/stamps/rxmunshi.webp" width="880" height="1080" alt="" loading="lazy"><strong>RxMunshi</strong></a><span>AI for Bharat</span><span>Next.js, TypeScript, Supabase</span><span class="row__date">29 Nov 2026</span><span class="row__go"><a href="https://saharshkumar7.github.io/RxMunshi/" target="_blank" rel="noopener" aria-label="Open RxMunshi">Open</a><a href="https://github.com/saharshkumar7/RxMunshi" target="_blank" rel="noopener" aria-label="RxMunshi code">Code</a></span></li>
+<li><a class="row__main" href="#khadya-disha"><img src="/assets/stamps/khadya-disha.webp" width="880" height="1080" alt="" loading="lazy"><strong>Khadya Disha</strong></a><span>AI for Bharat</span><span>Python, Pyodide, Web Speech</span><span class="row__date">13 Dec 2026</span><span class="row__go"><a href="https://saharshkumar7.github.io/khadya-disha/" target="_blank" rel="noopener" aria-label="Open Khadya Disha">Open</a><a href="https://github.com/saharshkumar7/khadya-disha" target="_blank" rel="noopener" aria-label="Khadya Disha code">Code</a></span></li>
+<li><a class="row__main" href="#moneywise"><img src="/assets/stamps/moneywise.webp" width="880" height="1080" alt="" loading="lazy"><strong>MoneyWise</strong></a><span>Web</span><span>React, TypeScript, Tailwind</span><span class="row__date">13 Dec 2026</span><span class="row__go"><a href="https://saharshkumar7.github.io/MoneyWise/" target="_blank" rel="noopener" aria-label="Open MoneyWise">Open</a><a href="https://github.com/saharshkumar7/MoneyWise" target="_blank" rel="noopener" aria-label="MoneyWise code">Code</a></span></li>
+<li><a class="row__main" href="#apple-at-50"><img src="/assets/stamps/apple-at-50.webp" width="880" height="1080" alt="" loading="lazy"><strong>Apple at 50</strong></a><span>Web</span><span>HTML, CSS, Vanilla JS</span><span class="row__date">28 Nov 2026</span><span class="row__go"><a href="https://saharshkumar7.github.io/Apple-at-50/" target="_blank" rel="noopener" aria-label="Open Apple at 50">Open</a><a href="https://github.com/saharshkumar7/Apple-at-50" target="_blank" rel="noopener" aria-label="Apple at 50 code">Code</a></span></li>
+</ul><p class="note">The first version of Rakshak is <a href="https://saharshkumar7.github.io/Rakshak/" target="_blank" rel="noopener">still online</a> too.</p></div></section>
+<section class="about" id="about"><div class="wrap about__grid">
+  <figure class="me"><div class="me__stamp"><img src="/assets/me.jpg" width="460" height="460" alt="Saharsh Kumar"><figcaption><strong>Saharsh</strong><span lang="hi">सहर्ष</span></figcaption></div></figure>
+  <div><h2>I build for the people around me</h2><p class="big">Scam calls reach our grandparents. Expiry dates are printed too small to read. School gates are chaos at 8 am. I’m a student, so I can’t fix all of that, but I can ship something that helps.</p><p class="big">I work across AI, web and apps, and robotics, and I like building against a hackathon deadline.</p>
+  <dl><div><dt>Based in</dt><dd>India</dd></div><div><dt>Built for</dt><dd>SDG Innovation Challenge, EY Techathon 7.0</dd></div><div><dt>Find me on</dt><dd><a href="https://github.com/saharshkumar7" target="_blank" rel="noopener">GitHub</a> and <a href="https://www.linkedin.com/in/saharshkumar7" target="_blank" rel="noopener">LinkedIn</a></dd></div></dl></div>
+</div></section>
+<section class="rules"><div class="wrap"><h2>Four rules I build by</h2><ul class="rules__grid"><li><h3>It runs on your device</h3><p>HalfSecond watches video and LabelLens reads labels inside the browser. The footage and photos stay on your phone.</p><span class="minis"><a href="#halfsecond" title="HalfSecond"><img src="/assets/stamps/halfsecond.webp" width="880" height="1080" alt="HalfSecond" loading="lazy"></a><a href="#labellens" title="LabelLens"><img src="/assets/stamps/labellens.webp" width="880" height="1080" alt="LabelLens" loading="lazy"></a></span></li><li><h3>It speaks your language</h3><p>Many of the people I build for don’t read English comfortably. So the apps talk, and they talk in Hindi.</p><span class="minis"><a href="#rakshak-v2" title="Rakshak"><img src="/assets/stamps/rakshak-v2.webp" width="880" height="1080" alt="Rakshak" loading="lazy"></a><a href="#khadya-disha" title="Khadya Disha"><img src="/assets/stamps/khadya-disha.webp" width="880" height="1080" alt="Khadya Disha" loading="lazy"></a></span></li><li><h3>It shows its reasons</h3><p>A verdict alone isn’t enough. You see the scam phrase, the clause or the blocked address behind it.</p><span class="minis"><a href="#originlock" title="OriginLock"><img src="/assets/stamps/originlock.webp" width="880" height="1080" alt="OriginLock" loading="lazy"></a><a href="#khadya-disha" title="Khadya Disha"><img src="/assets/stamps/khadya-disha.webp" width="880" height="1080" alt="Khadya Disha" loading="lazy"></a></span></li><li><h3>A person decides</h3><p>RxMunshi can draft a claim, but it can’t send one. The owner approves every step.</p><span class="minis"><a href="#rxmunshi" title="RxMunshi"><img src="/assets/stamps/rxmunshi.webp" width="880" height="1080" alt="RxMunshi" loading="lazy"></a></span></li></ul></div></section>
+<section class="skills" id="skills"><div class="wrap skills__grid"><div class="skills__head"><h2>What I use, and where I used it</h2><p>The stamps beside each skill are the projects that needed it.</p><div class="feed" hidden><h3>Fresh from GitHub</h3><ul></ul></div></div><ul class="skills__list"><li><span>TypeScript</span><span class="minis"><a href="#halfsecond" title="HalfSecond"><img src="/assets/stamps/halfsecond.webp" width="880" height="1080" alt="HalfSecond" loading="lazy"></a><a href="#rxmunshi" title="RxMunshi"><img src="/assets/stamps/rxmunshi.webp" width="880" height="1080" alt="RxMunshi" loading="lazy"></a><a href="#moneywise" title="MoneyWise"><img src="/assets/stamps/moneywise.webp" width="880" height="1080" alt="MoneyWise" loading="lazy"></a></span></li><li><span>JavaScript</span><span class="minis"><a href="#originlock" title="OriginLock"><img src="/assets/stamps/originlock.webp" width="880" height="1080" alt="OriginLock" loading="lazy"></a><a href="#rakshak-v2" title="Rakshak"><img src="/assets/stamps/rakshak-v2.webp" width="880" height="1080" alt="Rakshak" loading="lazy"></a><a href="#labellens" title="LabelLens"><img src="/assets/stamps/labellens.webp" width="880" height="1080" alt="LabelLens" loading="lazy"></a><a href="#apple-at-50" title="Apple at 50"><img src="/assets/stamps/apple-at-50.webp" width="880" height="1080" alt="Apple at 50" loading="lazy"></a></span></li><li><span>Python</span><span class="minis"><a href="#khadya-disha" title="Khadya Disha"><img src="/assets/stamps/khadya-disha.webp" width="880" height="1080" alt="Khadya Disha" loading="lazy"></a></span></li><li><span>React and Next.js</span><span class="minis"><a href="#rxmunshi" title="RxMunshi"><img src="/assets/stamps/rxmunshi.webp" width="880" height="1080" alt="RxMunshi" loading="lazy"></a><a href="#moneywise" title="MoneyWise"><img src="/assets/stamps/moneywise.webp" width="880" height="1080" alt="MoneyWise" loading="lazy"></a></span></li><li><span>Computer vision</span><span class="minis"><a href="#halfsecond" title="HalfSecond"><img src="/assets/stamps/halfsecond.webp" width="880" height="1080" alt="HalfSecond" loading="lazy"></a><a href="#labellens" title="LabelLens"><img src="/assets/stamps/labellens.webp" width="880" height="1080" alt="LabelLens" loading="lazy"></a></span></li><li><span>AI agents</span><span class="minis"><a href="#originlock" title="OriginLock"><img src="/assets/stamps/originlock.webp" width="880" height="1080" alt="OriginLock" loading="lazy"></a><a href="#rxmunshi" title="RxMunshi"><img src="/assets/stamps/rxmunshi.webp" width="880" height="1080" alt="RxMunshi" loading="lazy"></a></span></li><li><span>Voice, Hindi and English</span><span class="minis"><a href="#rakshak-v2" title="Rakshak"><img src="/assets/stamps/rakshak-v2.webp" width="880" height="1080" alt="Rakshak" loading="lazy"></a><a href="#labellens" title="LabelLens"><img src="/assets/stamps/labellens.webp" width="880" height="1080" alt="LabelLens" loading="lazy"></a><a href="#rxmunshi" title="RxMunshi"><img src="/assets/stamps/rxmunshi.webp" width="880" height="1080" alt="RxMunshi" loading="lazy"></a><a href="#khadya-disha" title="Khadya Disha"><img src="/assets/stamps/khadya-disha.webp" width="880" height="1080" alt="Khadya Disha" loading="lazy"></a></span></li><li><span>Databases</span><span class="minis"><a href="#rxmunshi" title="RxMunshi"><img src="/assets/stamps/rxmunshi.webp" width="880" height="1080" alt="RxMunshi" loading="lazy"></a></span></li><li><span>Offline web apps</span><span class="minis"><a href="#halfsecond" title="HalfSecond"><img src="/assets/stamps/halfsecond.webp" width="880" height="1080" alt="HalfSecond" loading="lazy"></a><a href="#labellens" title="LabelLens"><img src="/assets/stamps/labellens.webp" width="880" height="1080" alt="LabelLens" loading="lazy"></a></span></li><li><span>Android and Windows</span><span class="minis"><a href="#rakshak-v2" title="Rakshak"><img src="/assets/stamps/rakshak-v2.webp" width="880" height="1080" alt="Rakshak" loading="lazy"></a></span></li></ul></div></section>
+<section class="contact" id="contact"><div class="wrap"><h2>Send me a postcard</h2>
+<form class="card"><div class="card__msg"><label for="pc-msg">Your message</label><textarea id="pc-msg" rows="6" required placeholder="Hi Saharsh, I have an idea…"></textarea><label for="pc-from">From</label><input id="pc-from" type="text" autocomplete="name" placeholder="Your name"></div>
+<div class="card__to"><img src="/assets/stamps/originlock.webp" width="880" height="1080" alt="" class="card__stamp"><address><span>Saharsh Kumar</span><span>saharshkumar92@gmail.com</span><span>India</span></address><button class="btn btn--ink" type="submit">Post it</button></div></form>
+<p class="contact__alt">“Post it” opens your email app with the message ready. Or find me on <a href="https://www.linkedin.com/in/saharshkumar7" target="_blank" rel="noopener">LinkedIn</a> and <a href="https://github.com/saharshkumar7" target="_blank" rel="noopener">GitHub</a>.</p></div></section>
 </main>
-
-<footer>
-  <div class="wrap footer__row"><span>© 2026 Saharsh Kumar · Made in India</span><span>Hand-built with WebGL + GSAP · <a href="https://github.com/saharshkumar7/saharshkumar7.github.io">source</a></span></div>
-  <div class="footer__big" aria-hidden="true"><span class="o">SAHARSH</span><span class="f">SAHARSH</span></div>
-</footer>
-
-<dialog class="case" id="case" aria-labelledby="case-title"></dialog>
+<footer><div class="wrap"><span>© 2026 Saharsh Kumar</span><a href="https://github.com/saharshkumar7/saharshkumar7.github.io" target="_blank" rel="noopener">How this site is made</a><a href="#top">Back to the top</a></div></footer>
+<dialog class="case" id="case-originlock" aria-labelledby="c-originlock" style="--bg:#1D45D8;--fg:#fff"><div class="case__scroll" data-lenis-prevent><button class="case__x" aria-label="Close">Close</button>
+<header><h2 id="c-originlock">OriginLock</h2><p>A firewall for AI agents. It ignores how a message is worded and checks two facts: who supplied the address, and whose data is inside.</p></header><img class="case__shot" src="/assets/shots/originlock.webp" width="1200" height="750" alt="Screenshot of OriginLock" loading="lazy">
+<div class="case__cols"><section><h3>The problem</h3><p>Prompt-injection filters hunt for bad phrases and miss new wordings. One hidden line on a web page can make an agent email your customer list to an attacker.</p></section><section><h3>How it works</h3><ol><li>Labels every MCP tool as untrusted, private or outbound</li><li>Tracks who first named each destination and what data each call carries</li><li>Blocks outbound calls where untrusted input chose the destination for private data</li><li>Dashboard traces each blocked call from source to recipient; observe mode before enforcing</li></ol></section><section><h3>Worth knowing</h3><ul><li>Drops in front of any MCP server with one config entry</li><li>No API key, no dependencies</li><li>Scripted attack demo, tested in CI</li></ul></section><section><h3>Built with</h3><p>JavaScript, Node 22, MCP gateway, Zero deps</p></section></div>
+<div class="proj__links"><a class="btn" href="https://saharshkumar7.github.io/originlock/" target="_blank" rel="noopener">Open OriginLock</a><a class="link" href="https://github.com/saharshkumar7/originlock" target="_blank" rel="noopener">Read the code</a></div></div></dialog>
+<dialog class="case" id="case-rakshak-v2" aria-labelledby="c-rakshak-v2" style="--bg:#F7B41A;--fg:#171B24"><div class="case__scroll" data-lenis-prevent><button class="case__x" aria-label="Close">Close</button>
+<header><h2 id="c-rakshak-v2">Rakshak</h2><p>Checks calls, messages, links and UPI codes for scams, then says the answer aloud in Hindi or English.</p></header><img class="case__shot" src="/assets/shots/rakshak-v2.webp" width="1200" height="750" alt="Screenshot of Rakshak" loading="lazy">
+<div class="case__cols"><section><h3>The problem</h3><p>Digital-arrest calls, fake KYC and “scan to receive money” QR codes are hard to spot in the moment, especially for older people.</p></section><section><h3>How it works</h3><ol><li>Call Shield listens on speaker and flags scam tactics live, then sounds an alarm</li><li>Message &amp; Link X-ray finds look-alike domains and highlights scam phrases as you type</li><li>UPI QR X-ray catches receive-money traps and fake refund payees</li><li>Label scan checks medicine expiry and food claims (LabelLens engine)</li></ol></section><section><h3>Worth knowing</h3><ul><li>Built for the SDG Innovation Challenge · SDG 16 · 3 · 10 · 4</li><li>Web, Android and Windows apps</li><li>SOS checklist + complaint writer for 1930 / cybercrime.gov.in</li><li>Senior mode, scam quiz, live scam alerts</li></ul></section><section><h3>Built with</h3><p>JavaScript, WebGL, Web Speech, Android, Windows</p></section></div>
+<div class="proj__links"><a class="btn" href="https://saharshkumar7.github.io/Rakshak-v2/" target="_blank" rel="noopener">Open Rakshak</a><a class="link" href="https://github.com/saharshkumar7/Rakshak-v2" target="_blank" rel="noopener">Read the code</a></div></div></dialog>
+<dialog class="case" id="case-halfsecond" aria-labelledby="c-halfsecond" style="--bg:#CC3A14;--fg:#fff"><div class="case__scroll" data-lenis-prevent><button class="case__x" aria-label="Close">Close</button>
+<header><h2 id="c-halfsecond">HalfSecond</h2><p>Film a school gate for a few minutes. It finds every close call between people and vehicles, then suggests what to fix first.</p></header><img class="case__shot" src="/assets/shots/halfsecond.webp" width="1200" height="750" alt="Screenshot of HalfSecond" loading="lazy">
+<div class="case__cols"><section><h3>The problem</h3><p>A school gate can look fine until someone is hurt. Near-misses are the warning sign, and they usually go unrecorded.</p></section><section><h3>How it works</h3><ol><li>See: YOLOX detects people, cycles, two-wheelers, cars, buses and trucks</li><li>Follow: a ByteTrack-style tracker links them frame to frame</li><li>Measure: people’s heights calibrate the camera, turning pixels into metres</li><li>Judge: post-encroachment time under 3 s is a near-miss; under 1.5 s at speed is dangerous</li><li>Advise: fixes are chosen from what was actually seen</li></ol></section><section><h3>Worth knowing</h3><ul><li>X-ray mode shows the engine’s working live</li><li>Gate history to compare before/after a speed breaker</li><li>PDF report + CSV export</li><li>Works offline after first load</li></ul></section><section><h3>Built with</h3><p>TypeScript, YOLOX, ONNX Runtime Web, Vite</p></section></div>
+<div class="proj__links"><a class="btn" href="https://saharshkumar7.github.io/halfsecond/" target="_blank" rel="noopener">Open HalfSecond</a><a class="link" href="https://github.com/saharshkumar7/halfsecond" target="_blank" rel="noopener">Read the code</a></div></div></dialog>
+<dialog class="case" id="case-labellens" aria-labelledby="c-labellens" style="--bg:#D3216A;--fg:#fff"><div class="case__scroll" data-lenis-prevent><button class="case__x" aria-label="Close">Close</button>
+<header><h2 id="c-labellens">LabelLens</h2><p>Point a camera at a medicine strip or food packet. It reads the tiny print aloud and warns about expiry dates and hidden sugar.</p></header><img class="case__shot" src="/assets/shots/labellens.webp" width="1200" height="750" alt="Screenshot of LabelLens" loading="lazy">
+<div class="case__cols"><section><h3>The problem</h3><p>Expiry dates and warnings are printed under 2 mm tall. Elderly people can’t read them; families miss what’s hidden on the back.</p></section><section><h3>How it works</h3><ol><li>On-device OCR reads the label</li><li>Detects medicine vs food and parses expiry, ingredients and claims</li><li>Grades food health and flags misleading claims</li><li>Speaks giant, colour-coded answers aloud</li></ol></section><section><h3>Worth knowing</h3><ul><li>Installable, offline-capable PWA</li><li>100% in-browser</li><li>Family Medicine Cabinet</li><li>SDG 3 · 10 · 12</li></ul></section><section><h3>Built with</h3><p>JavaScript, OCR, PWA, Web Speech</p></section></div>
+<div class="proj__links"><a class="btn" href="https://saharshkumar7.github.io/LabelLens/" target="_blank" rel="noopener">Open LabelLens</a><a class="link" href="https://github.com/saharshkumar7/LabelLens" target="_blank" rel="noopener">Read the code</a></div></div></dialog>
+<dialog class="case" id="case-rxmunshi" aria-labelledby="c-rxmunshi" style="--bg:#0C5A45;--fg:#fff"><div class="case__scroll" data-lenis-prevent><button class="case__x" aria-label="Close">Close</button>
+<header><h2 id="c-rxmunshi">RxMunshi</h2><p>An AI clerk for Indian pharmacies. It spots billing mistakes and expiring stock, drafts the fix, and waits for the owner to approve.</p></header><img class="case__shot" src="/assets/shots/rxmunshi.webp" width="1200" height="750" alt="Screenshot of RxMunshi" loading="lazy">
+<div class="case__cols"><section><h3>The problem</h3><p>Small pharmacies lose money to expired stock, short supplies and missed refills, on top of compliance paperwork.</p></section><section><h3>How it works</h3><ol><li>Bill scanner verifies deliveries: price rises, above-MRP, short supply, short-dated</li><li>Expiry radar picks the best action per batch and chases credit notes</li><li>Rx-to-register matches FEFO stock and writes the H1 entry at the moment of supply</li><li>Munshi agent in Hindi/Hinglish/English proposes; the owner approves</li></ol></section><section><h3>Worth knowing</h3><ul><li>“The model proposes, code validates, the owner approves, the system verifies.”</li><li>DPDP-compliant WhatsApp refills</li><li>Inspector mode + compliance PDF</li><li>Append-only audit trail</li></ul></section><section><h3>Built with</h3><p>Next.js, TypeScript, Supabase, Gemini, Postgres</p></section></div>
+<div class="proj__links"><a class="btn" href="https://saharshkumar7.github.io/RxMunshi/" target="_blank" rel="noopener">Open RxMunshi</a><a class="link" href="https://github.com/saharshkumar7/RxMunshi" target="_blank" rel="noopener">Read the code</a></div></div></dialog>
+<dialog class="case" id="case-khadya-disha" aria-labelledby="c-khadya-disha" style="--bg:#F0831A;--fg:#171B24"><div class="case__scroll" data-lenis-prevent><button class="case__x" aria-label="Close">Close</button>
+<header><h2 id="c-khadya-disha">Khadya Disha</h2><p>Tell it about your food business in Hindi, Hinglish or English. It works out which FSSAI licence you need and shows the clause behind it.</p></header><img class="case__shot" src="/assets/shots/khadya-disha.webp" width="1200" height="750" alt="Screenshot of Khadya Disha" loading="lazy">
+<div class="case__cols"><section><h3>The problem</h3><p>Home cooks and chaat sellers don’t know whether they need a Registration, State or Central licence, and the rules are buried in legal text.</p></section><section><h3>How it works</h3><ol><li>Extracts facts from speech, typing and documents, each with its source words</li><li>Dialogue confirms facts and spots conflicts (₹90 lakh said vs ₹2.2 crore on paper)</li><li>Rules engine routes to Registration, State or Central licence with the clause</li><li>Prepares a mock form or a clarification letter, never submits</li></ol></section><section><h3>Worth knowing</h3><ul><li>EY Techathon 7.0 · Problem Statement 3</li><li>Same Python engine runs in the browser via Pyodide</li><li>No server, data stays on device</li></ul></section><section><h3>Built with</h3><p>Python, Pyodide, Web Speech, Rules engine</p></section></div>
+<div class="proj__links"><a class="btn" href="https://saharshkumar7.github.io/khadya-disha/" target="_blank" rel="noopener">Open Khadya Disha</a><a class="link" href="https://github.com/saharshkumar7/khadya-disha" target="_blank" rel="noopener">Read the code</a></div></div></dialog>
+<dialog class="case" id="case-moneywise" aria-labelledby="c-moneywise" style="--bg:#A6DBBE;--fg:#171B24"><div class="case__scroll" data-lenis-prevent><button class="case__x" aria-label="Close">Close</button>
+<header><h2 id="c-moneywise">MoneyWise</h2><p>Pocket money tracking for students. Type what you spent the way you’d text it, and it’s logged.</p></header><img class="case__shot" src="/assets/shots/moneywise.webp" width="1200" height="750" alt="Screenshot of MoneyWise" loading="lazy">
+<div class="case__cols"><section><h3>The problem</h3><p>Students lose track of small spends and never hit their savings goals.</p></section><section><h3>How it works</h3><ol><li>Plain-language quick add with a live preview</li><li>Dashboard with totals, category chart and goal progress</li><li>Smart alerts: daily savings needed, top spending category</li><li>Goal sliders show how many days sooner you could finish</li></ol></section><section><h3>Worth knowing</h3><ul><li>No login, no server, entries never leave the device</li><li>Edit, delete and undo</li><li>Unit + Playwright tests</li></ul></section><section><h3>Built with</h3><p>React, TypeScript, Tailwind, Recharts, Vitest</p></section></div>
+<div class="proj__links"><a class="btn" href="https://saharshkumar7.github.io/MoneyWise/" target="_blank" rel="noopener">Open MoneyWise</a><a class="link" href="https://github.com/saharshkumar7/MoneyWise" target="_blank" rel="noopener">Read the code</a></div></div></dialog>
+<dialog class="case" id="case-apple-at-50" aria-labelledby="c-apple-at-50" style="--bg:#1F242D;--fg:#fff"><div class="case__scroll" data-lenis-prevent><button class="case__x" aria-label="Close">Close</button>
+<header><h2 id="c-apple-at-50">Apple at 50</h2><p>Fifty years of Apple told through scroll, in plain HTML, CSS and JavaScript. An unofficial fan project.</p></header><img class="case__shot" src="/assets/shots/apple-at-50.webp" width="1200" height="750" alt="Screenshot of Apple at 50" loading="lazy">
+<div class="case__cols"><section><h3>The problem</h3><p>A design exercise: how far can plain HTML, CSS and JavaScript go without a framework?</p></section><section><h3>How it works</h3><ol><li>Pinned, scroll-driven scenes with inertial scrolling</li><li>3D device try-on studio and side-by-side compare</li><li>AirPods engraving, “Which iPhone is you?” quiz</li><li>Command palette to jump anywhere</li></ol></section><section><h3>Worth knowing</h3><ul><li>No framework, no bundler</li><li>Unofficial fan concept, not affiliated with Apple Inc.</li></ul></section><section><h3>Built with</h3><p>HTML, CSS, Vanilla JS, 0 dependencies</p></section></div>
+<div class="proj__links"><a class="btn" href="https://saharshkumar7.github.io/Apple-at-50/" target="_blank" rel="noopener">Open Apple at 50</a><a class="link" href="https://github.com/saharshkumar7/Apple-at-50" target="_blank" rel="noopener">Read the code</a></div></div></dialog>
 </body>
 </html>
