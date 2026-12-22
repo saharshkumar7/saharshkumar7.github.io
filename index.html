@@ -11,122 +11,121 @@
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://saharshkumar7.github.io/" />
 <meta name="twitter:card" content="summary_large_image" />
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Saharsh Kumar","alternateName":["Saharsh Kr","saharshkumar7"],"url":"https://saharshkumar7.github.io/","image":"https://avatars.githubusercontent.com/u/283966321?v=4","jobTitle":"Student Developer","nationality":"India","knowsAbout":["Artificial Intelligence","Computer Vision","Web Development","Robotics"],"sameAs":["https://github.com/saharshkumar7","https://www.linkedin.com/in/saharshkumar7"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Saharsh Kumar","alternateName":["Saharsh Kr","saharshkumar7"],"url":"https://saharshkumar7.github.io/","image":"https://avatars.githubusercontent.com/u/283966321?v=4","jobTitle":"Student Developer","knowsAbout":["Artificial Intelligence","Computer Vision","Web Development","Robotics"],"sameAs":["https://github.com/saharshkumar7","https://www.linkedin.com/in/saharshkumar7"]}</script>
 <meta name="theme-color" content="#060609" />
 <meta property="og:title" content="Saharsh Kumar — Portfolio" />
 <meta property="og:image" content="https://saharshkumar7.github.io/assets/shots/originlock.webp" />
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g'%3E%3Cstop stop-color='%238b5cf6'/%3E%3Cstop offset='1' stop-color='%2322d3ee'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='16' cy='16' r='16' fill='url(%23g)'/%3E%3Ctext x='16' y='21' font-size='13' font-weight='800' text-anchor='middle' font-family='sans-serif' fill='%23060609'%3ESK%3C/text%3E%3C/svg%3E" />
 <link rel="preload" href="/figtree.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="stylesheet" href="/style.css" />
+<script>(function(d){d.classList.add('js');try{if(sessionStorage.getItem('sk-seen')||matchMedia('(prefers-reduced-motion: reduce)').matches)d.classList.add('ready')}catch(e){}setTimeout(function(){d.classList.add('ready')},7000)})(document.documentElement)</script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.3.4/dist/lenis.min.js" defer></script>
+<script src="/main.js" defer></script>
 </head>
 <body>
+<div class="loader" aria-hidden="true">
+  <div class="loader__top"><span>Saharsh Kumar</span><span>Portfolio — 2026</span></div>
+  <div><div class="loader__count" id="count">0</div><div class="loader__bar"><i></i></div></div>
+</div>
+<canvas id="gl" aria-hidden="true"></canvas>
 <div class="aurora" aria-hidden="true"><span></span><span></span><span></span></div>
-<canvas id="field" aria-hidden="true"></canvas>
-<div class="vignette" aria-hidden="true"></div>
 <div class="grain" aria-hidden="true"></div>
-<div class="cursor" aria-hidden="true"></div><div class="cursor-ring" aria-hidden="true"></div>
 <div class="progress" aria-hidden="true"></div>
+<div class="cursor" aria-hidden="true"><span class="cursor__label"></span></div>
+<div class="preview" aria-hidden="true"><img alt="" /></div>
 
 <nav class="nav" aria-label="Main">
   <a class="nav__logo" href="#top" aria-label="Home">SK</a>
-  <div class="nav__links">
-    <a href="#work" class="keep">Work</a><a href="#about">About</a><a href="#stack">Stack</a><a href="#log">Log</a>
-  </div>
+  <div class="nav__links"><a href="#work" class="keep">Work</a><a href="#index">Index</a><a href="#stack">Stack</a><a href="#log">Log</a></div>
   <a class="nav__cta magnetic" href="#contact">Let's talk</a>
 </nav>
 
-<main id="top">
-<section class="hero">
-  <div class="wrap hero__grid">
-    <div>
-      <span class="status"><i></i>Student developer · India · Open to hackathons</span>
-      <h1>
-        <span class="line"><span style="--i:0">I build AI</span></span>
-        <span class="line"><span style="--i:1">that <span class="rotator" id="rotator">protects</span></span></span>
-        <span class="line"><span style="--i:2" class="outline">people.</span></span>
-      </h1>
-      <p class="hero__sub">I'm <b>Saharsh Kumar</b>. I ship real apps that catch scam calls, read medicine labels aloud, spot near-misses at school gates and firewall AI agents — <b>running on your device, in Hindi and English.</b></p>
-      <div class="hero__ctas">
-        <a class="btn btn--primary magnetic" href="#work">See my work <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
-        <a class="btn magnetic" href="https://github.com/saharshkumar7" target="_blank" rel="noopener">GitHub <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
-      </div>
-    </div>
-    <div class="stage" id="stage" aria-hidden="true">
-      <div class="stage__inner">
-        <div class="shot"><img src="/assets/shots/rakshak-v2.webp" alt="" /></div>
-        <div class="shot"><img src="/assets/shots/halfsecond.webp" alt="" /></div>
-        <div class="shot"><img src="/assets/shots/originlock.webp" alt="" /></div>
-        <div class="chip chip--a"><span class="dot" style="background:#ef4444">⛔</span><div>Call blocked<small>OriginLock · exfil attempt</small></div></div>
-        <div class="chip chip--b"><span class="dot" style="background:#facc15">🛡️</span><div>DANGER — scam<small>Rakshak · बोलकर बताया</small></div></div>
-        <div class="chip chip--c"><span class="dot" style="background:#22c55e">0.5s</span><div>Near-miss found<small>HalfSecond · on-device</small></div></div>
-      </div>
+<main>
+<section class="hero" id="top">
+  <div class="hero__meta">
+    <span class="status"><i></i>Open to hackathons &amp; collabs</span>
+    <span class="hero__loc">India · IST <b id="clock">--:--</b></span>
+  </div>
+  <h1 class="hero__name" aria-label="Saharsh Kumar">
+    <span class="row"><span class="chars">Saharsh</span></span>
+    <span class="row row--2"><span class="chars outline">Kumar</span></span>
+  </h1>
+  <div class="hero__bottom">
+    <p class="hero__sub">Student developer. I build AI that <span class="rotator" id="rotator">protects</span> people — on-device apps that catch scam calls, read medicine labels aloud, spot near-misses at school gates and firewall AI agents. <b>In हिंदी and English.</b></p>
+    <div class="hero__ctas">
+      <a class="btn btn--primary magnetic" href="#work">See my work <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+      <a class="btn magnetic" href="https://github.com/saharshkumar7" target="_blank" rel="noopener">GitHub <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+      <a class="badge-rot" href="#work" aria-label="Scroll to work"><svg viewBox="0 0 120 120" aria-hidden="true"><defs><path id="circ" d="M60,60 m-47,0 a47,47 0 1,1 94,0 a47,47 0 1,1 -94,0"/></defs><text><textPath href="#circ">Scroll down ✦ See my work ✦ </textPath></text></svg><b>↓</b></a>
     </div>
   </div>
-  <div class="scroll-hint">SCROLL</div>
 </section>
 
-<div class="marquee" aria-hidden="true"><div class="marquee__track" id="marquee"></div></div>
+<div class="marquee" data-dir="-1" aria-hidden="true"><div class="marquee__track"></div></div>
+<div class="marquee marquee--alt" data-dir="1" aria-hidden="true"><div class="marquee__track"></div></div>
 
-<section id="about">
+<section class="manifesto" id="about">
   <div class="wrap">
+    <span class="eyebrow">( About )</span>
+    <p class="manifesto__text" id="manifesto">I'm Saharsh, a student developer who ships real things. Most of my apps run <em>on your phone</em>, not on a server. They speak <em>Hindi and English</em>. They protect grandparents from scam calls, children at school gates and shopkeepers from paperwork. The model proposes, code validates, and <em>a human always decides.</em></p>
     <div class="stats" data-reveal>
-      <div class="stat"><b data-count="9">0</b><span>Projects shipped</span></div>
-      <div class="stat"><b data-count="8">0</b><span>Live apps you can open now</span></div>
-      <div class="stat"><b data-count="100" data-suffix="%">0</b><span>On-device · your data stays yours</span></div>
-      <div class="stat"><b data-count="2">0</b><span>Languages spoken · हिंदी + English</span></div>
+      <div class="stat"><b data-count="8">8</b><span>Projects, all live right now</span></div>
+      <div class="stat"><b data-count="4">4</b><span>Fields · security, vision, Bharat, web</span></div>
+      <div class="stat"><b data-count="0">0</b><span>Sign-ups needed to try them</span></div>
+      <div class="stat"><b data-count="2">2</b><span>Languages · हिंदी + English</span></div>
     </div>
   </div>
 </section>
 
-<section id="work" style="padding-top:0">
+<section class="work" id="work">
+  <div class="work__pin">
+    <div class="work__head wrap"><div><span class="eyebrow">( Selected work )</span><h2 class="h2 split">Things I've <em>shipped.</em></h2></div><div class="work__count"><b id="wcur">01</b>/ 08</div></div>
+    <div class="track" id="track"></div>
+    <div class="hbar"><i id="hbar"></i></div>
+  </div>
+</section>
+
+<section id="index">
   <div class="wrap">
-    <div class="section-head">
-      <div data-reveal><span class="eyebrow">Selected work · 2026</span><h2 class="h2">Things I've <em>shipped.</em></h2></div>
-      <p class="lead" data-reveal style="--d:1">Every project below is live. Click any card for the full case study — the problem, how it works and what it's built with.</p>
-    </div>
-
-    <article class="feature" id="featured" data-reveal></article>
-
-    <div class="section-head" style="margin:80px 0 28px">
-      <div class="filters" id="filters" role="tablist" aria-label="Filter projects"></div>
-    </div>
-    <div class="grid" id="grid"></div>
+    <div class="section-head"><div><span class="eyebrow">( Index )</span><h2 class="h2 split">Every project, <em>organised.</em></h2></div><div class="filters" id="filters" role="tablist" aria-label="Filter projects"></div></div>
+    <div class="rows" id="rows"></div>
   </div>
 </section>
 
 <section>
   <div class="wrap">
-    <div class="section-head"><div data-reveal><span class="eyebrow">How I build</span><h2 class="h2">Built for <em>real people.</em></h2></div></div>
+    <div class="section-head"><div><span class="eyebrow">( How I build )</span><h2 class="h2 split">Built for <em>real people.</em></h2></div></div>
     <div class="bento">
-      <div class="tile tile--wide" data-reveal><div class="tile__glow" style="background:#8b5cf6"></div><div class="tile__icon">📱</div><span class="big">0</span><h4>Runs on your device</h4><p>No servers, no sign-ups, no API keys. Videos, photos and messages never leave the phone — and most apps work offline.</p></div>
-      <div class="tile tile--wide" data-reveal style="--d:1"><div class="tile__glow" style="background:#f59e0b"></div><div class="tile__icon">🗣️</div><span class="big">हि</span><h4>Speaks Hindi &amp; English</h4><p>Verdicts read aloud, big text, senior mode. Built for grandparents, shopkeepers and students — not just developers.</p></div>
+      <div class="tile tile--wide" data-reveal><div class="tile__glow" style="background:#8b5cf6"></div><div class="tile__icon">📱</div><span class="big">0</span><h4>Runs on your device</h4><p>Most of my apps need no server, no sign-up and no API key. HalfSecond and LabelLens keep your videos and photos on the phone.</p></div>
+      <div class="tile tile--wide" data-reveal><div class="tile__glow" style="background:#f59e0b"></div><div class="tile__icon">🗣️</div><span class="big">हि</span><h4>Speaks Hindi &amp; English</h4><p>Verdicts read aloud, big text, senior mode. Built for grandparents, shopkeepers and students — not just developers.</p></div>
       <div class="tile" data-reveal><div class="tile__glow" style="background:#22d3ee"></div><div class="tile__icon">✅</div><h4>Human approves</h4><p>The model proposes, code validates, a person decides.</p></div>
-      <div class="tile" data-reveal style="--d:1"><div class="tile__glow" style="background:#4ade80"></div><div class="tile__icon">🚀</div><h4>Ships live</h4><p>CI-tested and deployed to GitHub Pages on every push.</p></div>
-      <div class="tile" data-reveal style="--d:2"><div class="tile__glow" style="background:#f472b6"></div><div class="tile__icon">🌍</div><h4>SDG-driven</h4><p>Safety, health, inclusion and education — SDG 3, 4, 10, 16.</p></div>
+      <div class="tile" data-reveal><div class="tile__glow" style="background:#4ade80"></div><div class="tile__icon">🚀</div><h4>Ships live</h4><p>Every project is on GitHub Pages, one click from trying it.</p></div>
+      <div class="tile" data-reveal><div class="tile__glow" style="background:#f472b6"></div><div class="tile__icon">🌍</div><h4>SDG-driven</h4><p>Safety, health, inclusion and education — SDG 3, 4, 10, 16.</p></div>
     </div>
   </div>
 </section>
 
 <section id="stack">
-  <div class="wrap">
-    <div class="section-head"><div data-reveal><span class="eyebrow">Toolbox</span><h2 class="h2">The <em>stack.</em></h2></div></div>
-    <div class="skills" id="skills"></div>
+  <div class="wrap stack__grid">
+    <div><span class="eyebrow">( Toolbox )</span><h2 class="h2 split">The <em>stack.</em></h2><div class="skills" id="skills"></div></div>
+    <div class="sphere" id="sphere" aria-hidden="true"></div>
   </div>
 </section>
 
 <section id="log">
   <div class="wrap">
-    <div class="section-head"><div data-reveal><span class="eyebrow">Build log</span><h2 class="h2">Shipping <em>every week.</em></h2></div></div>
-    <ol class="timeline" id="timeline"><div class="timeline__fill" id="tlfill"></div></ol>
+    <div class="section-head"><div><span class="eyebrow">( Build log )</span><h2 class="h2 split">What shipped, <em>and when.</em></h2></div></div>
+    <ol class="timeline" id="timeline"><li class="timeline__fill" id="tlfill" aria-hidden="true" style="padding:0"></li></ol>
   </div>
 </section>
 
 <section class="contact" id="contact">
   <div class="wrap">
-    <span class="eyebrow" data-reveal>Got an idea, a hackathon or a problem?</span>
-    <h2 class="contact__big" data-reveal>Let's build<br /><span class="grad">something.</span></h2>
-    <a class="contact__mail" href="mailto:saharshkumar92@gmail.com" data-reveal>saharshkumar92@gmail.com</a>
-    <div class="contact__links" data-reveal>
+    <span class="eyebrow">( Got an idea, a hackathon or a problem? )</span>
+    <h2 class="contact__big split">Let's build <span class="grad">something.</span></h2>
+    <a class="contact__mail" href="mailto:saharshkumar92@gmail.com">saharshkumar92@gmail.com</a>
+    <div class="contact__links">
       <a class="btn btn--primary magnetic" href="mailto:saharshkumar92@gmail.com">Email me <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
       <a class="btn magnetic" href="https://www.linkedin.com/in/saharshkumar7" target="_blank" rel="noopener">LinkedIn</a>
       <a class="btn magnetic" href="https://github.com/saharshkumar7" target="_blank" rel="noopener">GitHub</a>
@@ -135,11 +134,11 @@
 </section>
 </main>
 
-<footer><div class="wrap"><span>© 2026 Saharsh Kumar · Made in India</span><span>Hand-built · no frameworks · <a href="https://github.com/saharshkumar7/saharshkumar7.github.io">source</a></span></div></footer>
+<footer>
+  <div class="wrap footer__row"><span>© 2026 Saharsh Kumar · Made in India</span><span>Hand-built with WebGL + GSAP · <a href="https://github.com/saharshkumar7/saharshkumar7.github.io">source</a></span></div>
+  <div class="footer__big" aria-hidden="true"><span class="o">SAHARSH</span><span class="f">SAHARSH</span></div>
+</footer>
 
 <dialog class="case" id="case" aria-labelledby="case-title"></dialog>
-
-<noscript><style>[data-reveal]{opacity:1;transform:none}</style></noscript>
-<script src="/main.js" defer></script>
 </body>
 </html>
