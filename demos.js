@@ -5,6 +5,32 @@
   const say = (text, lang) => { if (!window.speechSynthesis) return; speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(text); u.lang = lang; u.rate = 0.95; const v = speechSynthesis.getVoices().find((x) => x.lang.replace('_', '-').startsWith(lang.slice(0, 2))); if (v) u.voice = v; speechSynthesis.speak(u) }
   const verdict = (out, cls, title, text = '') => { out.innerHTML = `<b class="${cls}">${title}</b>${text}` }
 
+  { // Moleprint: every seat gets its own pattern of word shifts; tracing compares the photo with all eight
+    const d = demo('moleprint'), para = d.$('.sheet-paper p'), paper = d.$('.sheet-paper'), seats = d.$('.seats')
+    const WORDS = 'Q4. A train leaves Pune at nine and reaches Nashik at noon. Find its average speed in km per hour.'.split(' ')
+    const bit = (seat, i, k) => { let x = Math.imul(seat * 7919 + i * 104729 + k * 1299709 + 11, 2654435761); x ^= x >>> 15; x = Math.imul(x, 2246822519); return (x ^ (x >>> 13)) & 1 ? 1 : -1 }
+    let seat = 5, big = false, timer
+    seats.innerHTML = Array.from({ length: 8 }, (_, i) => `<button type="button" data-seat="${i + 1}">Seat ${i + 1}</button>`).join('')
+    para.innerHTML = WORDS.map((w) => `<span>${w}</span>`).join(' ')
+    const show = () => {
+      clearTimeout(timer); paper.classList.remove('tracing'); paper.classList.toggle('big', big)
+      d.$$('[data-seat]').forEach((b) => { b.classList.toggle('solid', +b.dataset.seat === seat); b.style.removeProperty('--m') })
+      ;[...para.children].forEach((w, i) => { const s = big ? 4 : 0.35; w.style.transform = `translate(${bit(seat, i, 1) * s}px,${bit(seat, i, 2) * s}px)`; w.style.color = big ? (bit(seat, i, 1) > 0 ? '#C02A0A' : '#1D45D8') : '' })
+      verdict(d.out, '', `Seat ${seat} leaks it`, big ? 'These are the shifts, made about ten times bigger.' : 'Can you see anything different? Nobody can.')
+    }
+    seats.addEventListener('click', (e) => { const b = e.target.closest('button'); if (b) { seat = +b.dataset.seat; show() } })
+    d.$('[data-do=zoom]').addEventListener('click', (e) => { big = !big; e.target.setAttribute('aria-pressed', big); e.target.textContent = big ? 'Hide the shifts' : 'Show the hidden shifts'; show() })
+    d.$('[data-do=trace]').addEventListener('click', () => {
+      show(); paper.classList.add('tracing'); verdict(d.out, '', 'Measuring every word', 'Comparing the photo with all eight copies.')
+      timer = setTimeout(() => {
+        const n = WORDS.length * 2, score = Array.from({ length: 8 }, (_, s) => WORDS.reduce((t, _w, i) => t + (bit(s + 1, i, 1) === bit(seat, i, 1)) + (bit(s + 1, i, 2) === bit(seat, i, 2)), 0))
+        const order = score.map((v, i) => [v, i + 1]).sort((a, b) => b[0] - a[0])
+        d.$$('[data-seat]').forEach((b, i) => b.style.setProperty('--m', score[i] / n))
+        paper.classList.remove('tracing'); verdict(d.out, 'no', `It was seat ${order[0][1]}`, `${order[0][0]} of ${n} shifts match. The next closest copy matches only ${order[1][0]}.`)
+      }, 1500)
+    })
+    show()
+  }
   { // Freelunch: the Corner Coffee example from its README, with the same numbers
     const d = demo('freelunch'), fixBtn = d.$('[data-move=fix]'), auto = d.$('[data-move=auto]')
     let cash, cup, pts, fixed = false, timer

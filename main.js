@@ -61,6 +61,15 @@
     target.style.setProperty('--tx', c((e.clientX - b.left - b.width / 2) / innerWidth * 1.6).toFixed(3)); target.style.setProperty('--ty', c((e.clientY - b.top - b.height / 2) / innerHeight * 1.4).toFixed(3))
   })
 
+  // A strip of small stamps on the side shows where you are in the projects
+  {
+    const rail = document.createElement('nav'), stack = $('.stack'); rail.className = 'rail'; rail.setAttribute('aria-label', 'Jump to a project')
+    rail.innerHTML = $$('.proj').map((p) => { const id = p.previousElementSibling.id; return `<a href="#${id}" aria-label="${$('h3', p).getAttribute('aria-label') || $('h3', p).textContent}"><img src="/assets/stamps/${id}.webp" alt=""></a>` }).join('')
+    document.body.append(rail); const dots = [...rail.children], marks = $$('.stack .anchor')
+    const place = () => { const b = stack.getBoundingClientRect(); rail.classList.toggle('show', b.top < innerHeight * 0.4 && b.bottom > innerHeight * 0.9); let n = 0; marks.forEach((m, i) => { if (m.getBoundingClientRect().top < innerHeight * 0.5) n = i }); dots.forEach((a, i) => a.classList.toggle('on', i === n)) }
+    addEventListener('scroll', place, { passive: true }); place()
+  }
+
   // The meaning of the name: start inside a letter, pull back until the word appears
   {
     const box = $('.meaning'), cv = $('canvas', box), ctx = cv.getContext('2d'), text = $('.meaning__text'), art = new Image(), WORD = 'सहर्ष', F = 200

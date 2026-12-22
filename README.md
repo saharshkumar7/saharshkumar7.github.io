@@ -6,6 +6,7 @@ Home page for my projects: https://saharshkumar7.github.io/
 
 | Project | What it does | Code |
 |---|---|---|
+| [Moleprint](https://saharshkumar7.github.io/moleprint/) | Finds whose copy of an exam paper leaked, from a photo | [GitHub](https://github.com/saharshkumar7/moleprint) |
 | [Freelunch](https://saharshkumar7.github.io/freelunch/) | Finds and closes free-money loops in shop rules | [GitHub](https://github.com/saharshkumar7/freelunch) |
 | [OriginLock](https://saharshkumar7.github.io/originlock/) | Firewall for AI agents that blocks private data going to an address a stranger supplied | [GitHub](https://github.com/saharshkumar7/originlock) |
 | [MoneyWise](https://saharshkumar7.github.io/MoneyWise/) | Pocket money and savings tracker for students | [GitHub](https://github.com/saharshkumar7/MoneyWise) |

@@ -38,7 +38,7 @@
       float lit = .8 + .24 * max(dot(n, l), 0.), glow = 1. - smoothstep(60., 620., distance(L.xy, W.xy));
       c.rgb = c.rgb * (lit + glow * .06) + c.a * pow(max(dot(n, h), 0.), 90.) * .3 * glow;
       o = min(c, vec4(c.a));
-      o = mix(o, vec4(10., 119., 129., 255.) / 255., F) * O;
+      o = mix(o, vec4(156., 207., 232., 255.) / 255., F) * O;
     }`, ['R', 'P', 'S', 'V', 'C', 'A', 'D', 'H', 'O', 'F', 'L'])
 
   const ink = program(`
@@ -83,15 +83,16 @@
   }
 
   // Scattered poses: x, y in half-viewports from the centre, z in px, rotations in radians, size factor
-  // Order: Freelunch, OriginLock, Rakshak, HalfSecond, LabelLens, RxMunshi, Khadya Disha, MoneyWise, Apple at 50, "Your idea?"
+  // Order: Moleprint, Freelunch, OriginLock, Rakshak, HalfSecond, LabelLens, RxMunshi, Khadya Disha, MoneyWise, Apple at 50, "Your idea?"
   const WIDE = [
+    [0.62, 0.03, 60, 0.2, -0.3, 0.1, 0.5],
     [0.94, -0.03, 90, 0.2, -0.35, 0.14, 0.82], [-0.535, 0.69, 40, 0.22, -0.3, 0.14, 0.72], [0.93, 0.55, 20, -0.2, 0.35, -0.16, 0.8], [-0.84, -0.33, 120, 0.15, 0.3, 0.1, 0.98], [0.33, 0.7, -40, 0.3, 0.2, -0.16, 0.74],
     [-0.64, -0.2, -70, -0.25, -0.25, -0.18, 0.86], [0.09, 0.67, -80, -0.3, 0.3, 0.12, 0.7], [0.32, 0.05, 20, 0.25, -0.35, 0.12, 0.7], [-0.985, 0.4, -40, -0.2, 0.4, -0.18, 0.7], [-0.28, 0.02, -30, 0.2, 0.3, -0.14, 0.42],
   ]
   // On wide screens some stamps sit in the gaps around the letters: x, y, width in em of the name
-  const ON_NAME = { 1: [0.85, 0.1, 0.485], 6: [2.24, 0.125, 0.46], 4: [2.79, 0.085, 0.49], 7: [2.74, 0.94, 0.46], 9: [1.42, 0.965, 0.27] }
+  const ON_NAME = { 0: [3.4, 0.965, 0.31], 2: [0.85, 0.1, 0.485], 7: [2.24, 0.125, 0.46], 5: [2.79, 0.085, 0.49], 8: [2.74, 0.94, 0.46], 10: [1.42, 0.965, 0.27] }
   const TALL = [
-    [0.0, 0.24, 130, 0.2, 0.25, -0.05, 1.16], [-0.56, 0.52, 40, 0.2, -0.3, 0.16, 1.08], [0.52, 0.6, 80, -0.2, 0.35, -0.16, 1.1], [0.68, 0.17, -30, 0.2, -0.25, 0.2, 1.0], [0.02, 0.7, -120, -0.3, -0.2, 0.05, 0.9],
+    [0.0, 0.24, 130, 0.2, 0.25, -0.05, 1.16], [0.34, 0.86, -150, 0.2, 0.25, -0.1, 0.8], [-0.56, 0.52, 40, 0.2, -0.3, 0.16, 1.08], [0.52, 0.6, 80, -0.2, 0.35, -0.16, 1.1], [0.68, 0.17, -30, 0.2, -0.25, 0.2, 1.0], [0.02, 0.7, -120, -0.3, -0.2, 0.05, 0.9],
     [-0.78, 0.12, -60, -0.3, 0.3, -0.24, 0.96], [0.98, 0.42, -120, 0.3, -0.5, 0.3, 0.8], [-0.24, 0.82, -170, 0.2, 0.3, -0.2, 0.8], [-0.98, 0.72, -140, -0.2, 0.5, -0.3, 0.8], [-1.6, 0.3, -140, 0, 0, 0, 0.6],
   ]
   const D = 1500
@@ -101,7 +102,7 @@
     const d = sharp; W = canvas.clientWidth; H = canvas.clientHeight
     canvas.width = W * d; canvas.height = H * d; gl.viewport(0, 0, canvas.width, canvas.height)
     const tall = W < H * 0.9; cols = tall ? 3 : 5; poses = tall ? TALL : WIDE; onName = tall ? {} : ON_NAME
-    rowCount = tall ? 3 : 2; const y = head.offsetTop + head.offsetHeight + 14
+    rowCount = tall ? 4 : 2; const y = head.offsetTop + head.offsetHeight + 14
     cell = Math.min((W - 40) / cols, (H - y - 26) / rowCount / 1.25)
     sheetY = H / 2 - (y + (H - y - 12) / 2)
     em = parseFloat(getComputedStyle(h1).fontSize); left = hero.offsetLeft + h1.offsetLeft; right = left + h1.offsetWidth; top = hero.offsetTop + h1.offsetTop
@@ -215,7 +216,7 @@
       s.ry = ry * w + Math.cos(t * 0.6 + s.i * 1.7) * 0.09 * w - arc * 0.45 + (1 - f) * 2.4 + s.tx * 0.6 * s.on * (1 - dive) + s.vx * 0.012
       s.rz = rz * w + (1 - f) * 0.8 + s.sw
       s.c = (0.2 + 0.09 * Math.sin(t * 1.1 + s.i * 1.3) + flutter * 0.2) * (w * 0.9 + arc * 0.7) + s.on * 0.08 + speed * 0.011
-      s.o = Math.min(1, b * 6) * (s.i === 9 && cols === 3 ? 1 - q : 1)
+      s.o = Math.min(1, b * 6) * (s.i === 10 && cols === 5 ? 1 - q : 1)
       s.x = (X - ax) * zoom + ax * (1 - pan); s.y = (Y - ay) * zoom + ay * (1 - pan); s.w = sw * zoom
       const m = 1 / (1 - s.z / D), lw = s.w * m
       s.a.style.cssText = `visibility:${dive > 0.04 ? 'hidden' : 'visible'};width:${lw}px;height:${lw * 1.25}px;z-index:${Math.round(s.z) + 500};transform:translate(${W / 2 + s.x * m - lw / 2}px,${H / 2 - s.y * m - lw * 0.625}px) rotate(${-s.rz}rad)`
