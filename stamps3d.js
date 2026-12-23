@@ -38,7 +38,7 @@
       float lit = .8 + .24 * max(dot(n, l), 0.), glow = 1. - smoothstep(60., 620., distance(L.xy, W.xy));
       c.rgb = c.rgb * (lit + glow * .06) + c.a * pow(max(dot(n, h), 0.), 90.) * .3 * glow;
       o = min(c, vec4(c.a));
-      o = mix(o, vec4(156., 207., 232., 255.) / 255., F) * O;
+      o = mix(o, vec4(138., 26., 48., 255.) / 255., F) * O;
     }`, ['R', 'P', 'S', 'V', 'C', 'A', 'D', 'H', 'O', 'F', 'L'])
 
   const ink = program(`
@@ -83,14 +83,14 @@
   }
 
   // Scattered poses: x, y in half-viewports from the centre, z in px, rotations in radians, size factor
-  // Order: Moleprint, KinShield, Freelunch, OriginLock, Rakshak, HalfSecond, LabelLens, RxMunshi, Khadya Disha, MoneyWise, Apple at 50, "Your idea?"
+  // Order: KinShield, Moleprint, Freelunch, OriginLock, Rakshak, HalfSecond, LabelLens, RxMunshi, Khadya Disha, MoneyWise, Apple at 50, "Your idea?"
   const WIDE = [
-    [0.62, 0.03, 60, 0.2, -0.3, 0.1, 0.5], [0.16, -0.79, 30, 0.2, 0.3, -0.1, 0.6],
+    [0.16, -0.79, 30, 0.2, 0.3, -0.1, 0.6], [0.62, 0.03, 60, 0.2, -0.3, 0.1, 0.5],
     [0.94, -0.03, 90, 0.2, -0.35, 0.14, 0.82], [-0.535, 0.69, 40, 0.22, -0.3, 0.14, 0.72], [0.93, 0.55, 20, -0.2, 0.35, -0.16, 0.8], [-0.84, -0.33, 120, 0.15, 0.3, 0.1, 0.98], [0.33, 0.7, -40, 0.3, 0.2, -0.16, 0.74],
     [-0.64, -0.2, -70, -0.25, -0.25, -0.18, 0.86], [0.09, 0.67, -80, -0.3, 0.3, 0.12, 0.7], [0.32, 0.05, 20, 0.25, -0.35, 0.12, 0.7], [-0.985, 0.4, -40, -0.2, 0.4, -0.18, 0.7], [-0.28, 0.02, -30, 0.2, 0.3, -0.14, 0.42],
   ]
   // On wide screens some stamps sit in the gaps around the letters: x, y, width in em of the name
-  const ON_NAME = { 0: [3.4, 0.965, 0.31], 3: [0.85, 0.1, 0.485], 8: [2.24, 0.125, 0.46], 6: [2.79, 0.085, 0.49], 9: [2.74, 0.94, 0.46], 11: [1.42, 0.965, 0.27] }
+  const ON_NAME = { 1: [3.4, 0.965, 0.31], 3: [0.85, 0.1, 0.485], 8: [2.24, 0.125, 0.46], 6: [2.79, 0.085, 0.49], 9: [2.74, 0.94, 0.46], 11: [1.42, 0.965, 0.27] }
   const TALL = [
     [0.0, 0.24, 130, 0.2, 0.25, -0.05, 1.16], [0.8, 0.86, -150, 0.2, -0.25, 0.14, 0.8], [0.34, 0.86, -150, 0.2, 0.25, -0.1, 0.8], [-0.56, 0.52, 40, 0.2, -0.3, 0.16, 1.08], [0.52, 0.6, 80, -0.2, 0.35, -0.16, 1.1], [0.68, 0.17, -30, 0.2, -0.25, 0.2, 1.0], [0.02, 0.7, -120, -0.3, -0.2, 0.05, 0.9],
     [-0.78, 0.12, -60, -0.3, 0.3, -0.24, 0.96], [0.98, 0.42, -120, 0.3, -0.5, 0.3, 0.8], [-0.24, 0.82, -170, 0.2, 0.3, -0.2, 0.8], [-0.98, 0.72, -140, -0.2, 0.5, -0.3, 0.8], [-1.6, 0.3, -140, 0, 0, 0, 0.6],
@@ -110,7 +110,7 @@
   size(); addEventListener('resize', size); document.fonts.ready.then(size)
 
   // The name
-  let nameTex = null, nameAt = 0
+  let nameTex = null, nameAt = 0, hindi = null, hindiAt = 0
   const im = new Image()
   im.onload = () => { nameTex = texture(im, false); nameAt = performance.now() }
   im.onerror = () => root.classList.add('no-ink')
@@ -156,7 +156,9 @@
   const drawName = (now, t, up) => {
     const age = (now - nameAt) / 1000
     // Hindi first, then a wave turns it into English. Scrolling away turns it back.
-    const wave = mix(-1.2, 5.6, ease(clamp((age - 1.5) / 1.9))), X = Math.min(wave, 5.6 - step(0, 0.14, p) * 7)
+    const want = document.documentElement.lang === 'hi' ? 1 : 0   // in Hindi mode the name stays in Hindi
+    hindi = hindi === null ? want : hindi + (want - hindi) * (1 - Math.exp((hindiAt - now) / 420)); hindiAt = now
+    const wave = mix(mix(-1.2, 5.6, ease(clamp((age - 1.5) / 1.9))), -1.4, hindi), X = Math.min(wave, 5.6 - step(0, 0.14, p) * 7)
     // The melt follows the pointer; on touch screens, or when idle, it wanders by itself
     const idle = now - moved > 5000, ready = age > 3.4
     const gx = idle ? 2 + Math.sin(t * 0.55) * 2.1 : (cx - left) / em, gy = idle ? 0.95 + Math.sin(t * 0.83 + 1) * 0.55 : (cy - top + up) / em

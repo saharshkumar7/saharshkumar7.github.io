@@ -412,3 +412,16 @@ h1{user-select:none;-webkit-user-select:none}
 .kin__one strong{display:block;font:400 25px/1.1 var(--display)}.kin__one.yes{background:#0C5A45;border-color:#0C5A45;color:#fff}button.kin__one:not(.yes):hover{background:#E4E9EE}.kin__one:disabled{opacity:.45;cursor:default}
 @media (min-width:701px){.album__grid{grid-template-columns:repeat(6,1fr)}}
 .nav__album{background:var(--mist)}.nav__album:hover{background:var(--ink)}
+
+/* language and sound */
+.nav__lang,.nav__sound{height:38px;border:1.5px solid var(--ink);border-radius:4px;background:var(--mist);font-weight:650;font-size:16px;line-height:1}
+.nav__lang{padding:4px 11px 0}.nav__sound{display:grid;place-items:center;width:40px;padding:0}.nav__lang:hover,.nav__sound:hover{background:var(--ink);color:#fff}
+.nav__sound .wave{display:none}.nav__sound[aria-pressed=true] .wave{display:block}.nav__sound[aria-pressed=true] .mute{display:none}.nav__sound[aria-pressed=true]{background:#F7B41A;color:var(--ink)}
+.nav__album{height:38px}
+@media (max-width:700px){.nav__sound{display:none}.nav nav{gap:8px}}
+@media (min-width:701px) and (max-width:1000px){.nav nav{gap:12px}.nav nav a:nth-child(3){display:none}}
+:root:lang(hi) h2,:root:lang(hi) .rules h3{line-height:1.22}
+:root:lang(hi) .about .big,:root:lang(hi) .proj__line,:root:lang(hi) .hero__row p{line-height:1.55}
+:root:lang(hi) .card label,:root:lang(hi) .maker__label{line-height:1.5}
+@media (min-width:701px){.nav nav{padding:3px 0 3px 14px;background:var(--mist);border-radius:4px}}
+@media (min-width:701px){:root:lang(hi) h1{font-size:min(22.6vw,calc((100vh - 276px)/1.96))}:root:lang(hi) .hero__row{margin-top:94px}}
