@@ -351,3 +351,22 @@ h1{user-select:none;-webkit-user-select:none}
 .rail{position:fixed;right:10px;top:50%;z-index:40;display:grid;gap:5px;transform:translate(70px,-50%);opacity:0;visibility:hidden;transition:.5s var(--ease)}.rail.show{transform:translate(0,-50%);opacity:1;visibility:visible}
 .rail a{width:34px;opacity:.6;transition:.4s var(--ease);transform-origin:100% 50%}.rail a.on{opacity:1;transform:scale(1.45) rotate(-5deg)}.rail a:hover{opacity:1;transform:scale(1.9)}
 @media (max-width:1199px),(max-height:640px){.rail{display:none}}
+
+/* stamp album */
+.nav nav{align-items:center}
+.nav__album{display:flex;align-items:center;gap:8px;padding:4px 10px 4px 5px;border:1.5px solid var(--ink);border-radius:4px;background:none;font-weight:650;font-size:16px;line-height:1;font-variant-numeric:tabular-nums}
+.nav__album img{width:26px;transform:rotate(-6deg)}.nav__album span{padding-top:3px}.nav__album:hover{background:var(--ink);color:#fff}
+.fly{position:fixed;z-index:300;max-width:none;pointer-events:none;will-change:transform;filter:drop-shadow(0 12px 14px rgba(10,14,22,.3))}
+.rail a:not(.got) img{filter:grayscale(1) opacity(.6)}
+.album header{padding-bottom:44px}
+.album__grid{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;padding:34px clamp(20px,4vw,52px) 10px}
+.case .album__grid li{padding:0;margin:0}.case .album__grid li::before{display:none}
+.album__grid a{position:relative;display:block;text-decoration:none;transition:transform .4s var(--ease)}.album__grid a:hover{transform:translateY(-5px) rotate(-2deg)}
+.album__grid img{opacity:0}.album__grid a::before{content:'';position:absolute;inset:5%;border:2px dashed #8D99A6;border-radius:3px}
+.album__grid span{position:absolute;inset:0;display:grid;place-items:center;text-align:center;font-weight:600;color:var(--soft);padding:12px}
+.album__grid .got img{opacity:1}.album__grid .got span,.album__grid .got a::before{display:none}
+.album .btn:disabled{opacity:.4;cursor:default;transform:none}
+@media (max-width:700px){.album__grid{grid-template-columns:repeat(3,1fr);gap:10px}.album__grid span{font-size:14px}.nav .nav__name{font-size:19px}.nav nav{gap:12px}.nav nav a:first-child{display:none}}
+.nav a{white-space:nowrap}
+.album .case__x{background:#fff;color:var(--ink)}
+@media (max-width:430px){.nav nav a[href="#contact"]{display:none}.nav .nav__name{font-size:22px}}
