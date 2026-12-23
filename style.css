@@ -411,3 +411,4 @@ h1{user-select:none;-webkit-user-select:none}
 .kin__one{display:block;padding:12px 12px 9px;border:1.5px solid var(--ink);border-radius:4px;background:none;text-align:left;font-size:15.5px;transition:background .25s,color .25s}
 .kin__one strong{display:block;font:400 25px/1.1 var(--display)}.kin__one.yes{background:#0C5A45;border-color:#0C5A45;color:#fff}button.kin__one:not(.yes):hover{background:#E4E9EE}.kin__one:disabled{opacity:.45;cursor:default}
 @media (min-width:701px){.album__grid{grid-template-columns:repeat(6,1fr)}}
+.nav__album{background:var(--mist)}.nav__album:hover{background:var(--ink)}
