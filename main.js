@@ -114,11 +114,11 @@
     let table = [], total = 0, L = 0, dashes = []
     const build = () => {
       const o = box.getBoundingClientRect(), W = o.width, at = (s) => { const b = $(s).getBoundingClientRect(); return { y: b.top - o.top, h: b.height, x: b.left - o.left, w: b.width } }
-      const a = at('.about'), r = at('.rules'), s = at('.skills'), card = $('.card'), wrap = card.offsetParent, c = { x: wrap.offsetLeft + card.offsetWidth - (W < 1000 ? 74 : 190), y: wrap.offsetTop + card.offsetTop - 27 }, small = W < 1000, e = small ? 0.955 : 0.968
+      const a = at('.about'), r = at('.rules'), s = at('.skills'), k = at('.maker'), card = $('.card'), wrap = card.offsetParent, c = { x: wrap.offsetLeft + card.offsetWidth - (W < 1000 ? 74 : 190), y: wrap.offsetTop + card.offsetTop - 27 }, small = W < 1000, e = small ? 0.955 : 0.968
       const gap = at('.skills__list').x - (small ? -W * 0.9 : 46), mid = small ? W * 0.95 : W * 0.5
       const P = [[W * 0.62, a.y - 60], [W * e, a.y + 90], [W * 0.978, a.y + a.h * 0.8], [mid, a.y + a.h - 70]]
       if (!small) P.push([W * 0.44, a.y + a.h + 6], [W * 0.5, a.y + a.h - 74], [W * 0.57, a.y + a.h + 10])   // a loop
-      P.push([mid, r.y + r.h * 0.42], [mid, r.y + r.h * 0.9], [small ? W * 0.95 : gap, s.y + 120], [small ? W * 0.95 : gap, s.y + s.h * 0.62], [W * (small ? 0.9 : 0.62), s.y + s.h - 40], [W * (small ? 0.72 : 0.7), c.y - 210], [c.x - 90, c.y - 60], [c.x, c.y])
+      P.push([mid, r.y + r.h * 0.42], [mid, r.y + r.h * 0.9], [small ? W * 0.95 : gap, s.y + 120], [small ? W * 0.95 : gap, s.y + s.h * 0.62], [W * (small ? 0.955 : 0.44), k.y + 70], [W * (small ? 0.955 : 0.44), k.y + k.h - 60], [W * (small ? 0.72 : 0.7), c.y - 210], [c.x - 90, c.y - 60], [c.x, c.y])
       let D = `M${P[0]}`
       for (let i = 0; i < P.length - 1; i++) { const p0 = P[i - 1] || P[i], p1 = P[i], p2 = P[i + 1], p3 = P[i + 2] || p2; D += `C${p1[0] + (p2[0] - p0[0]) / 6},${p1[1] + (p2[1] - p0[1]) / 6} ${p2[0] - (p3[0] - p1[0]) / 6},${p2[1] - (p3[1] - p1[1]) / 6} ${p2}` }
       path.setAttribute('d', D); total = path.getTotalLength(); table = []; let far = -1e9

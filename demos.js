@@ -31,6 +31,20 @@
     })
     show()
   }
+  { // KinShield: a payment that was someone else's idea needs two of three relatives
+    const d = demo('kinshield'), kin = d.$$('[data-kin]')
+    const run = () => {
+      const caller = d.$('[name=ks-idea]:checked').value === 'caller', yes = kin.filter((b) => b.getAttribute('aria-pressed') === 'true').map((b) => b.dataset.kin)
+      d.$('.kin__one span').textContent = caller ? 'Yes, she’s scared' : 'Yes, it’s her plan'
+      kin.forEach((b) => { const on = yes.includes(b.dataset.kin); b.classList.toggle('yes', on); b.disabled = !caller; b.querySelector('span').textContent = !caller ? 'Not needed' : on ? 'Approved' : 'Tap to approve' })
+      if (!caller) verdict(d.out, 'ok', 'Goes through', 'She chose who to pay and how much.')
+      else if (!yes.length) verdict(d.out, 'no', 'Held', 'A stranger started this. One more person has to agree.')
+      else verdict(d.out, 'ok', 'Goes through', `${yes[0]} heard about it and agreed. Would you have?`)
+    }
+    d.el.addEventListener('change', run)
+    kin.forEach((b) => b.addEventListener('click', () => { b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') !== 'true'); run() }))
+    run()
+  }
   { // Freelunch: the Corner Coffee example from its README, with the same numbers
     const d = demo('freelunch'), fixBtn = d.$('[data-move=fix]'), auto = d.$('[data-move=auto]')
     let cash, cup, pts, fixed = false, timer

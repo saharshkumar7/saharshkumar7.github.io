@@ -6,6 +6,7 @@ Home page for my projects: https://saharshkumar7.github.io/
 
 | Project | What it does | Code |
 |---|---|---|
+| [KinShield](https://akshatinnovate-png.github.io/KinShield/) | A family shield against cyber fraud, built with Akshat Sarkar and Aarush | [GitHub](https://github.com/akshatinnovate-png/KinShield) |
 | [Moleprint](https://saharshkumar7.github.io/moleprint/) | Finds whose copy of an exam paper leaked, from a photo | [GitHub](https://github.com/saharshkumar7/moleprint) |
 | [Freelunch](https://saharshkumar7.github.io/freelunch/) | Finds and closes free-money loops in shop rules | [GitHub](https://github.com/saharshkumar7/freelunch) |
 | [OriginLock](https://saharshkumar7.github.io/originlock/) | Firewall for AI agents that blocks private data going to an address a stranger supplied | [GitHub](https://github.com/saharshkumar7/originlock) |
@@ -30,6 +31,7 @@ Plain HTML, CSS and JavaScript. There is no build step.
 | `main.js` | Scrolling, dialogs, the postcard form and the GitHub list |
 | `tools/stamps.py` | Draws the stamps and saves them to `assets/stamps` |
 | `tools/name_sdf.py` | Builds the ink texture for the Hindi and English name |
+| `tools/pages.py` | Builds the page for each project, share images and the sitemap |
 | `tools/fonts.py` | Downloads the fonts |
 
 To add a project, draw its stamp in `tools/stamps.py`, run the script, then copy one of the project blocks in `index.html`.
