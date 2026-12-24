@@ -75,7 +75,7 @@
     c.width = 2530; c.height = 1330
     x.fillStyle = '#EDF1F4'; x.fillRect(0, 0, c.width, c.height)
     x.fillStyle = '#171B24'; x.font = '92px "Rozha One"'; x.fillText('The full set', 72, 142)
-    const all = await Promise.all([...ids, 'your-idea'].map((id) => { const im = new Image(); im.src = src(id); return im.decode().then(() => im) }))
+    const all = await Promise.all([...ids].map((id) => { const im = new Image(); im.src = src(id); return im.decode().then(() => im) }))
     all.forEach((im, i) => x.drawImage(im, 50 + (i % 6) * 402, 185 + Math.floor(i / 6) * 502, w, h))
     const day = new Date().toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric' })
     x.font = '500 34px "Anek Latin"'; x.fillText('Collected on ' + day + ' at saharshkumar7.github.io', 74, 1275)

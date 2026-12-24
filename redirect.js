@@ -1,7 +1,7 @@
 // GitHub Pages addresses are case-sensitive: /moneywise/ is a 404 when the repo is called MoneyWise.
 // GitHub shows 404.html for any such address, and this sends the visitor to the right project.
 ;(() => {
-  const PROJECTS = ['moleprint', 'freelunch', 'originlock', 'MoneyWise', 'Rakshak-v2', 'Rakshak', 'LabelLens', 'Apple-at-50', 'RxMunshi', 'khadya-disha', 'halfsecond']
+  const PROJECTS = ['babelcontrol', 'moleprint', 'freelunch', 'originlock', 'MoneyWise', 'Rakshak-v2', 'Rakshak', 'LabelLens', 'Apple-at-50', 'RxMunshi', 'khadya-disha', 'halfsecond']
   const OLD_NAMES = { 'rakshak-sdg': 'Rakshak-v2' }
 
   const [, first = '', ...rest] = location.pathname.split('/')

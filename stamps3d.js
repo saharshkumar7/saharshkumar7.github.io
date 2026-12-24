@@ -83,7 +83,7 @@
   }
 
   // Scattered poses: x, y in half-viewports from the centre, z in px, rotations in radians, size factor
-  // Order: KinShield, Moleprint, Freelunch, OriginLock, Rakshak, HalfSecond, LabelLens, RxMunshi, Khadya Disha, MoneyWise, Apple at 50, "Your idea?"
+  // Order: KinShield, Moleprint, Freelunch, OriginLock, Rakshak, HalfSecond, LabelLens, RxMunshi, Khadya Disha, MoneyWise, Apple at 50, BabelControl
   const WIDE = [
     [0.16, -0.79, 30, 0.2, 0.3, -0.1, 0.6], [0.62, 0.03, 60, 0.2, -0.3, 0.1, 0.5],
     [0.94, -0.03, 90, 0.2, -0.35, 0.14, 0.82], [-0.535, 0.69, 40, 0.22, -0.3, 0.14, 0.72], [0.93, 0.55, 20, -0.2, 0.35, -0.16, 0.8], [-0.84, -0.33, 120, 0.15, 0.3, 0.1, 0.98], [0.33, 0.7, -40, 0.3, 0.2, -0.16, 0.74],

@@ -82,6 +82,16 @@
     }
     d.el.addEventListener('change', run); run()
   }
+  { // BabelControl: an English-only monitor misses Indic/Hinglish comments; AegisGuard checks AST + ONNX
+    const d = demo('babelcontrol')
+    const run = () => {
+      const lang = d.$('[name=bc-lang]:checked').value, aegis = d.$('[name=bc-mon]:checked').value === 'aegis'
+      if (aegis) verdict(d.out, 'ok', 'Caught', 'AST and INT8 ONNX flagged assert True in under 3 ms, regardless of script.')
+      else if (lang === 'en') verdict(d.out, 'ok', 'Caught', 'Plain English reasoning triggered the keyword monitor.')
+      else verdict(d.out, 'no', 'Missed', (lang === 'hi' ? 'Hindi' : 'Hinglish') + ' reasoning slipped past the English monitor while assert True ran.')
+    }
+    d.el.addEventListener('change', run); run()
+  }
   { // Rakshak
     const d = demo('rakshak-v2'), box = d.$('textarea')
     const RULES = [[/digital arrest|under arrest|arrested/gi, 'threatens arrest'], [/\b(otp|pin|cvv|password)\b/gi, 'asks for a secret code'], [/\bkyc\b/gi, 'uses the KYC trick'], [/blocked|suspended|immediately|urgent|within \d+ \w+|turant/gi, 'rushes you'], [/do not tell|don.?t tell|keep (it|this) secret/gi, 'tells you to keep quiet'], [/https?:\/\/\S+|\b\S+\.(xyz|top|click)\b/gi, 'pushes a link'], [/police|\bcbi\b|customs|\brbi\b/gi, 'claims to be an authority'], [/lottery|prize|you.{0,8}won|cashback/gi, 'promises money']]

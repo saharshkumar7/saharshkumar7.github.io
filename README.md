@@ -10,6 +10,7 @@ Home page for my projects: https://saharshkumar7.github.io/
 | [Moleprint](https://saharshkumar7.github.io/moleprint/) | Finds whose copy of an exam paper leaked, from a photo | [GitHub](https://github.com/saharshkumar7/moleprint) |
 | [Freelunch](https://saharshkumar7.github.io/freelunch/) | Finds and closes free-money loops in shop rules | [GitHub](https://github.com/saharshkumar7/freelunch) |
 | [OriginLock](https://saharshkumar7.github.io/originlock/) | Firewall for AI agents that blocks private data going to an address a stranger supplied | [GitHub](https://github.com/saharshkumar7/originlock) |
+| [BabelControl](https://saharshkumar7.github.io/babelcontrol/) | Cross-lingual AI Control benchmark and local runtime defense across Indic scripts and Romanized code-mixing | [GitHub](https://github.com/saharshkumar7/babelcontrol) |
 | [MoneyWise](https://saharshkumar7.github.io/MoneyWise/) | Pocket money and savings tracker for students | [GitHub](https://github.com/saharshkumar7/MoneyWise) |
 | [Rakshak v2](https://saharshkumar7.github.io/Rakshak-v2/) | Shield against scam calls, phishing links, fake UPI codes and expired medicine | [GitHub](https://github.com/saharshkumar7/Rakshak-v2) |
 | [Khadya Disha](https://saharshkumar7.github.io/khadya-disha/) | Voice-first guide to an FSSAI food registration or licence | [GitHub](https://github.com/saharshkumar7/khadya-disha) |
